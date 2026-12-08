@@ -1,17 +1,17 @@
 [
     {
         "isbn": "0471637688",
-        "titulo": "",
+        "titulo": "Fields and electrodynamics",
         "titulo original": "",
-        "autor": "",
+        "autor": "Visscher, Pieter B.",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "Wiley",
+        "publicacao": "1988",
         "impressao": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/8446599-M.jpg"
     },
     {
         "isbn": "8691083169",
@@ -29,31 +29,31 @@
     },
     {
         "isbn": "9780521635035",
-        "titulo": "",
+        "titulo": "Quantum computation and quantum information",
         "titulo original": "",
-        "autor": "",
+        "autor": "Nielsen, Michael A.; Chuang, Isaac L.; INDIA, CAMBRIDGE",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "Cambridge University Press",
+        "publicacao": "Mar 17, 2000",
         "impressao": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/8712368-M.jpg"
     },
     {
         "isbn": "9780131865457",
-        "titulo": "",
+        "titulo": "Physical chemistry",
         "titulo original": "",
-        "autor": "",
+        "autor": "Tinoco, Ignacio",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "Prentice Hall",
+        "publicacao": "1995",
         "impressao": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/88677-M.jpg"
     },
     {
         "isbn": "--",
@@ -11519,7 +11519,7 @@
         "edicao": "3",
         "lingua": "Português",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/15393499-M.jpg"
     },
     {
         "isbn": "9780525427575",
