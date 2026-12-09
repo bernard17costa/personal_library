@@ -1,18 +1,4 @@
-[
-    {
-        "isbn": "9780691087276",
-        "titulo": "Maxwell's demon",
-        "titulo original": "",
-        "autor": "Rex, Andrew F.",
-        "tradutor": "",
-        "editora": "Princeton University Press",
-        "publicacao": "1990",
-        "impressao": "1990",
-        "edicao": "1",
-        "lingua": "English",
-        "emprestado": "",
-        "capa": "https://covers.openlibrary.org/b/id/13878995-M.jpg"
-    },
+[    
     {
         "isbn": "9788562450365",
         "titulo": "",
@@ -54,6 +40,20 @@
         "lingua": "",
         "emprestado": "",
         "capa": ""
+    },
+    {
+        "isbn": "9780691087276",
+        "titulo": "Maxwell's demon",
+        "titulo original": "",
+        "autor": "Rex, Andrew F.",
+        "tradutor": "",
+        "editora": "Princeton University Press",
+        "publicacao": "1990",
+        "impressao": "1990",
+        "edicao": "1",
+        "lingua": "English",
+        "emprestado": "",
+        "capa": "https://covers.openlibrary.org/b/id/13878995-M.jpg"
     },
     {
         "isbn": "9780521539296",
