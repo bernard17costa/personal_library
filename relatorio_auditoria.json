@@ -2,21 +2,14 @@
   "total_registros": 1166,
   "reparos_sintaxe": [],
   "campos_realinhados": [],
-  "titulos_originais_preenchidos": 6,
+  "titulos_originais_preenchidos": 0,
   "isbns_invalidos": [
     {
       "indice": 0,
       "isbn_original": "0138341X",
       "isbn_limpo": "0138341X",
-      "titulo": "",
+      "titulo": "Applied multivariate statistical analysis",
       "motivo": "tamanho_invalido (8 dígitos)"
-    },
-    {
-      "indice": 3,
-      "isbn_original": "9780521862710",
-      "isbn_limpo": "9780521862710",
-      "titulo": "",
-      "motivo": "digito_verificador_invalido"
     },
     {
       "indice": 20,
@@ -1688,22 +1681,17 @@
       }
     ]
   },
-  "registros_vazios": [
-    {
-      "indice": 0,
-      "isbn": "0138341X"
-    }
-  ],
+  "registros_vazios": [],
   "sem_capa_apos_busca": [
     {
       "indice": 0,
       "isbn": "0138341X",
-      "titulo": ""
+      "titulo": "Applied multivariate statistical analysis"
     },
     {
       "indice": 6,
       "isbn": "9788536307299",
-      "titulo": "Estatística Não-paramétrica Para Cências Do Cmportamento - 2.ed."
+      "titulo": "Estatística Não-paramétrica Para Cências Do Cmportamento"
     },
     {
       "indice": 7,
