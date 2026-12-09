@@ -1,54 +1,54 @@
 [
     {
         "isbn": "9780262531429",
-        "titulo": "",
-        "titulo original": "",
-        "autor": "",
+        "titulo": "The Engine of Reason, The Seat of the Soul",
+        "titulo original": "The Engine of Reason, The Seat of the Soul",
+        "autor": "Churchland, Paul M.",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "The MIT Press",
+        "publicacao": "August 1, 1996",
         "impressao": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/151293-M.jpg"
     },
     {
         "isbn": "9788580554052",
-        "titulo": "",
-        "titulo original": "",
-        "autor": "",
+        "titulo": "Princípios de Neurociências",
+        "titulo original": "Princípios de Neurociências",
+        "autor": "Kandel, Eric R.; Schwartz, James H.; Jessell, Thomas M.; Siegelbaum, Steven A.; Hudspeth, A. J.",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "AMGH",
+        "publicacao": "2014",
         "impressao": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/10482458-M.jpg"
     },
     {
         "isbn": "9780838522219",
-        "titulo": "",
-        "titulo original": "",
-        "autor": "",
+        "titulo": "Essentials of neural science and behavior",
+        "titulo original": "Essentials of neural science and behavior",
+        "autor": "Schwartz, James H.; Jessell, Thomas M.; Kandel, Eric R.",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "Appleton & Lange",
+        "publicacao": "1995",
         "impressao": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/12603317-M.jpg"
     },
     {
         "isbn": "9780838522475",
-        "titulo": "",
-        "titulo original": "",
-        "autor": "",
+        "titulo": "Essentials of neural science and behavior",
+        "titulo original": "Essentials of neural science and behavior",
+        "autor": "Kandel, Eric R.; Schwartz, James H.; Jessell, Thomas M.",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "Prentice Hall International",
+        "publicacao": "1995",
         "impressao": "",
         "edicao": "",
         "lingua": "",
@@ -67,13 +67,13 @@
         "edicao": "1",
         "lingua": "English",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/4485201-M.jpg"
     },
     {
         "isbn": "070048584",
         "titulo": "Mechanics - Berkeley Physics Course - Volume 1",
         "titulo original": "Mechanics - Berkeley Physics Course - Volume 1",
-        "autor": "Kittel, Charles; Knight, Walter D.; Ruderman, Malvin ",
+        "autor": "Kittel, Charles; Knight, Walter D.; Ruderman, Malvin",
         "tradutor": "--",
         "editora": "McGraw-Hill",
         "publicacao": "1962",
@@ -98,7 +98,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Quantum Physics - Berkeley Physics Course - Volume 4",
         "titulo original": "Quantum Physics - Berkeley Physics Course - Volume 4",
         "autor": "Wichmann, Eyvind H.",
@@ -137,7 +137,7 @@
         "edicao": "2",
         "lingua": "English",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/8626015-M.jpg"
     },
     {
         "isbn": "9780865426535",
