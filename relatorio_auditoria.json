@@ -2,15 +2,8 @@
   "total_registros": 1159,
   "reparos_sintaxe": [],
   "campos_realinhados": [],
-  "titulos_originais_preenchidos": 4,
+  "titulos_originais_preenchidos": 0,
   "isbns_invalidos": [
-    {
-      "indice": 8,
-      "isbn_original": "9780198088434",
-      "isbn_limpo": "9780198088434",
-      "titulo": "",
-      "motivo": "digito_verificador_invalido"
-    },
     {
       "indice": 13,
       "isbn_original": "9780838522475",
@@ -1681,36 +1674,22 @@
       }
     ]
   },
-  "registros_vazios": [
-    {
-      "indice": 0,
-      "isbn": "9788573793154"
-    },
-    {
-      "indice": 1,
-      "isbn": "9788573798548"
-    }
-  ],
+  "registros_vazios": [],
   "sem_capa_apos_busca": [
     {
       "indice": 0,
       "isbn": "9788573793154",
-      "titulo": ""
+      "titulo": "Fisiopatologia clinica do sistema nervoso: fundamentos da semiologia"
     },
     {
       "indice": 1,
       "isbn": "9788573798548",
-      "titulo": ""
+      "titulo": "Neurofisiologia clinica: principios basicos e aplicações"
     },
     {
       "indice": 2,
       "isbn": "9788520413920",
       "titulo": "Neurociência do Comportamento"
-    },
-    {
-      "indice": 8,
-      "isbn": "9780198088434",
-      "titulo": ""
     },
     {
       "indice": 13,
