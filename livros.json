@@ -1,17 +1,17 @@
 [
     {
         "isbn": "9780691087276",
-        "titulo": "",
+        "titulo": "Maxwell's demon",
         "titulo original": "",
-        "autor": "",
+        "autor": "Rex, Andrew F.",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "Princeton University Press",
+        "publicacao": "1990",
         "impressao": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/13878995-M.jpg"
     },
     {
         "isbn": "9788562450365",
@@ -40,7 +40,7 @@
         "lingua": "",
         "emprestado": "",
         "capa": ""
-    },    
+    },
     {
         "isbn": "9788588325592",
         "titulo": "",
@@ -57,17 +57,17 @@
     },
     {
         "isbn": "9780521539296",
-        "titulo": "",
+        "titulo": "Consistent Quantum Theory",
         "titulo original": "",
-        "autor": "",
+        "autor": "Griffiths, Robert B.",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "Cambridge University Press",
+        "publicacao": "December 8, 2003",
         "impressao": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/344485-M.jpg"
     },
     {
         "isbn": "0471637688",
@@ -6745,7 +6745,7 @@
         "edicao": "1",
         "lingua": "English",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/8731043-M.jpg"
     },
     {
         "isbn": "--",
