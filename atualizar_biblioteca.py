@@ -48,6 +48,19 @@ def limpar_invisiveis(texto: str) -> str:
     return limpo.strip()
 
 
+def extrair_ano(valor_data: Any) -> str:
+    """Extrai apenas o ano (4 dígitos, ex.: 1990) de datas como '1990-05', 'May 1990' ou '1990'."""
+    if valor_data is None:
+        return ""
+    texto = limpar_invisiveis(str(valor_data))
+    if not texto:
+        return ""
+    match = re.search(r"\b(1[0-9]{3}|20[0-2][0-9])\b", texto)
+    if match:
+        return match.group(1)
+    return texto
+
+
 def normalizar_isbn(raw_isbn: Any) -> tuple[str, str | None]:
     """
     Normaliza um ISBN e retorna (isbn_limpo, motivo_problema_ou_None).
@@ -277,7 +290,7 @@ def buscar_google_books(codigo_isbn: str) -> dict[str, str] | None:
                     "titulo": info.get("title", ""),
                     "autor": formatar_multiplos_nomes(autor_bruto),
                     "editora": info.get("publisher", ""),
-                    "publicacao": info.get("publishedDate", ""),
+                    "publicacao": extrair_ano(info.get("publishedDate", "")),
                     "lingua": info.get("language", "").upper(),
                     "capa": info.get("imageLinks", {}).get("thumbnail", ""),
                 }
@@ -303,7 +316,7 @@ def buscar_open_library(codigo_isbn: str) -> dict[str, str] | None:
                     "titulo": info.get("title", ""),
                     "autor": formatar_multiplos_nomes(autor_bruto),
                     "editora": editoras,
-                    "publicacao": info.get("publish_date", ""),
+                    "publicacao": extrair_ano(info.get("publish_date", "")),
                     "lingua": "",
                     "capa": capa,
                 }
@@ -449,7 +462,7 @@ def main() -> None:
                     atualizado = True
 
                 if not str(livro.get("publicacao", "")).strip() and dados.get("publicacao"):
-                    livro["publicacao"] = dados["publicacao"]
+                    livro["publicacao"] = extrair_ano(dados["publicacao"])
                     atualizado = True
 
                 if not str(livro.get("lingua", "")).strip() and dados.get("lingua"):
