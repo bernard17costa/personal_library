@@ -1,37 +1,37 @@
-[    
+[
     {
         "isbn": "9780865426535",
-        "titulo": "",
-        "titulo original": "",
-        "autor": "",
+        "titulo": "Choosing and using statistics",
+        "titulo original": "Choosing and using statistics",
+        "autor": "Dytham, Calvin",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "Blackwell Science",
+        "publicacao": "1999",
         "impressao": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/655993-M.jpg"
     },
     {
         "isbn": "9780070334847",
-        "titulo": "",
-        "titulo original": "",
-        "autor": "",
+        "titulo": "Schaum's outline of theory and problems of tensor calculus",
+        "titulo original": "Schaum's outline of theory and problems of tensor calculus",
+        "autor": "Kay, David C.",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "McGraw-Hill",
+        "publicacao": "1988",
         "impressao": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/54399-M.jpg"
     },
     {
         "isbn": "9788562450365",
         "titulo": "Cálculo Vetorial e Aplicações",
         "titulo original": "Cálculo Vetorial e Aplicações",
-        "autor": "Machado, Kleber Daum ",
+        "autor": "Machado, Kleber Daum",
         "tradutor": "--",
         "editora": "Todapalavra",
         "publicacao": "2014",
@@ -9816,8 +9816,8 @@
     {
         "isbn": "",
         "titulo": "",
-        "titulo original": "Caiuby, Ligia Junqueira",
-        "autor": "W. Somerset",
+        "titulo original": "",
+        "autor": "Caiuby, Ligia Junqueira",
         "tradutor": "1944",
         "editora": "1946",
         "publicacao": "1",
