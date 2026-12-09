@@ -1,4 +1,4 @@
-[    
+[
     {
         "isbn": "9788562450365",
         "titulo": "",
@@ -44,7 +44,7 @@
     {
         "isbn": "9780691087276",
         "titulo": "Maxwell's demon",
-        "titulo original": "",
+        "titulo original": "Maxwell's demon",
         "autor": "Rex, Andrew F.",
         "tradutor": "",
         "editora": "Princeton University Press",
@@ -58,7 +58,7 @@
     {
         "isbn": "9780521539296",
         "titulo": "Consistent Quantum Theory",
-        "titulo original": "",
+        "titulo original": "Consistent Quantum Theory",
         "autor": "Griffiths, Robert B.",
         "tradutor": "",
         "editora": "Cambridge University Press",
@@ -126,10 +126,10 @@
         "capa": "https://covers.openlibrary.org/b/id/88677-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Implantação de elétrodos para o estudo eletrofisiológico do ciclo vigília-sono do rato",
         "titulo original": "Implantação de elétrodos para o estudo eletrofisiológico do ciclo vigília-sono do rato",
-        "autor": "Andersen, Monica Levy; Valle, Angela Cristina do; Timo-Iaria, Cesar; Tufik, Sergio ",
+        "autor": "Andersen, Monica Levy; Valle, Angela Cristina do; Timo-Iaria, Cesar; Tufik, Sergio",
         "tradutor": "--",
         "editora": "UNIFESP",
         "publicacao": "2001",
@@ -183,8 +183,8 @@
     },
     {
         "isbn": "9780316173643",
-        "titulo": "Medical Neurosciences: An Approach to Anatomy, Pathology, and Physiology by Systems and Levels ",
-        "titulo original": "Medical Neurosciences: An Approach to Anatomy, Pathology, and Physiology by Systems and Levels ",
+        "titulo": "Medical Neurosciences: An Approach to Anatomy, Pathology, and Physiology by Systems and Levels",
+        "titulo original": "Medical Neurosciences: An Approach to Anatomy, Pathology, and Physiology by Systems and Levels",
         "autor": "Westmoreland, Barbara",
         "tradutor": "--",
         "editora": "Little, Brown and Co.",
@@ -213,7 +213,7 @@
         "isbn": "9788571647329",
         "titulo": "As frutas de Jorge Amado, ou, O livro de delícias de Fadul Abdala",
         "titulo original": "As frutas de Jorge Amado, ou, O livro de delícias de Fadul Abdala",
-        "autor": "Amado, Paloma Jorge ",
+        "autor": "Amado, Paloma Jorge",
         "tradutor": "--",
         "editora": "Companhia das Letras",
         "publicacao": "1997",
@@ -297,7 +297,7 @@
         "isbn": "9780412055515",
         "titulo": "Markov chain Monte Carlo in practice",
         "titulo original": "Markov chain Monte Carlo in practice",
-        "autor": "Gilks, W.R.; Richardson, S.; Spiegelhalter, David ",
+        "autor": "Gilks, W.R.; Richardson, S.; Spiegelhalter, David",
         "tradutor": "--",
         "editora": "Chapman & Hall",
         "publicacao": "1996",
@@ -588,7 +588,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Notas de Literatura",
         "titulo original": "Noten Zur Literatur",
         "autor": "Adorno, Theodor",
@@ -770,7 +770,7 @@
         "capa": "https://covers.openlibrary.org/b/id/13755324-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Casa dos Espíritos",
         "titulo original": "La casa de los espíritus",
         "autor": "Allende, Isabel",
@@ -910,7 +910,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Espumas Flutuantes",
         "titulo original": "Espumas Flutuantes",
         "autor": "Alves, Castro",
@@ -924,7 +924,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Farda, Fardão, Camisola de Dormir",
         "titulo original": "Farda, Fardão, Camisola de Dormir",
         "autor": "Amado, Jorge",
@@ -938,7 +938,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Tieta do Agreste",
         "titulo original": "Tieta do Agreste",
         "autor": "Amado, Jorge",
@@ -1078,7 +1078,7 @@
         "capa": "https://covers.openlibrary.org/b/id/11370636-M.jpg"
     },
     {
-        "isbn": "‎ 9788535920598",
+        "isbn": "9788535920598",
         "titulo": "Claro Enigma",
         "titulo original": "Claro Enigma",
         "autor": "Andrade, Carlos Drummond de",
@@ -1134,7 +1134,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Os Condenados",
         "titulo original": "Os Condenados",
         "autor": "Andrade, Oswald de",
@@ -1148,7 +1148,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Torturas e maus-tratos no Brasil",
         "titulo original": "Torturas e maus-tratos no Brasil",
         "autor": "Internacional, Anistia",
@@ -1176,7 +1176,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A rebeldia do trabalho: o confronto operário no ABC Paulista: as greves de 1978/80",
         "titulo original": "A rebeldia do trabalho: o confronto operário no ABC Paulista: as greves de 1978/80",
         "autor": "Antunes, Ricardo",
@@ -1288,7 +1288,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Condição Humana",
         "titulo original": "The Human Condition",
         "autor": "Arendt, Hannah",
@@ -1456,7 +1456,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Sete Contos",
         "titulo original": "Sete Contos",
         "autor": "Assis, Machado de",
@@ -1526,7 +1526,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Helena",
         "titulo original": "Helena",
         "autor": "Assis, Machado de",
@@ -1652,7 +1652,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Noite Na Taverna",
         "titulo original": "Noite Na Taverna",
         "autor": "Azevedo, Álvares de",
@@ -1666,7 +1666,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Lira dos Vinte Anos",
         "titulo original": "Lira dos Vinte Anos",
         "autor": "Azevedo, Álvares de",
@@ -1792,7 +1792,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Em Tom de Conversa",
         "titulo original": "Taking It Over",
         "autor": "Barnes, Julian",
@@ -1806,7 +1806,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Álgebra Linear",
         "titulo original": "Álgebra Linear",
         "autor": "Barone Júnior, Mário",
@@ -1848,7 +1848,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Recordações do Escrivão Isaías Caminha",
         "titulo original": "Recordações do Escrivão Isaías Caminha",
         "autor": "Barreto, Lima",
@@ -1988,7 +1988,7 @@
         "capa": "https://covers.openlibrary.org/b/id/9339932-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Rebelião de Lúcifer",
         "titulo original": "La Rebelión de Lucifer",
         "autor": "Benitez, J. J.",
@@ -2002,7 +2002,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Operação Cavalo de Tróia",
         "titulo original": "Caballo de Troya",
         "autor": "Benitez, J. J.",
@@ -2044,7 +2044,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Tratado Sobre os Principios do Conhecimento Humano / Investigação Acerca do Entendimento Humano / Ensaios Morais, Politicos e Literarios",
         "titulo original": "A Treatise Concerning the Principles of Human Knowledge / An Enquiry Concerning Human Understanding / Essays, Moral, Political, and Literary",
         "autor": "Berkeley, Berkley/ Hume, David",
@@ -2128,7 +2128,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Exorcista",
         "titulo original": "The Exorcist",
         "autor": "Blatty, William Peter",
@@ -2170,7 +2170,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Sonetos Completos",
         "titulo original": "Sonetos Completos",
         "autor": "Bocage, Manuel Maria Barbosa",
@@ -2324,7 +2324,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Física Atómica",
         "titulo original": "Física Atómica",
         "autor": "Born, Max",
@@ -2380,7 +2380,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Science et religion dans la philosophie contemporaine",
         "titulo original": "Science et religion dans la philosophie contemporaine",
         "autor": "Boutroux, Émile",
@@ -2464,7 +2464,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Não Verás País Nenhum",
         "titulo original": "Não Verás País Nenhum",
         "autor": "Brandão, Ignácio Loyola",
@@ -2534,7 +2534,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Sobre o Infinito, o Universo e os Mundos / O Ensaiador / A Cidade do Sol",
         "titulo original": "De l'infinito universo et mondi / Il Saggiatore / Civitas Solis",
         "autor": "Bruno, Girdano / Galilei, Galileu / Campanella, Tommaso",
@@ -2828,7 +2828,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "La Peste",
         "titulo original": "La Peste",
         "autor": "Camus, Albert",
@@ -3038,7 +3038,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Incrível Roubo da Loteca",
         "titulo original": "O Incrível Roubo da Loteca",
         "autor": "Carr, Stella",
@@ -3094,7 +3094,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Poemas de Um Só",
         "titulo original": "Poemas de Um Só",
         "autor": "Carvalho, Heitos Figueira de",
@@ -3248,7 +3248,7 @@
         "capa": "https://covers.openlibrary.org/b/id/13787423-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "História: Antiga e Medieval",
         "titulo original": "História: Antiga e Medieval",
         "autor": "Castro, Therezinha de",
@@ -3360,7 +3360,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "El Loco",
         "titulo original": "",
         "autor": "Chekhov, Anton",
@@ -3430,7 +3430,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "El Template de Nasse House",
         "titulo original": "Dead Man's Folly",
         "autor": "Christie, Agatha",
@@ -3446,8 +3446,8 @@
     {
         "isbn": "",
         "titulo": "",
-        "titulo original": "Christie, Agatha",
-        "autor": "Cal, Stella de",
+        "titulo original": "",
+        "autor": "Christie, Agatha",
         "tradutor": "Molino",
         "editora": "1956",
         "publicacao": "--",
@@ -3500,7 +3500,7 @@
         "capa": "https://covers.openlibrary.org/b/id/8709244-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Tai-Pan",
         "titulo original": "Tai-Pan",
         "autor": "Clavell, james",
@@ -3612,7 +3612,7 @@
         "capa": "https://covers.openlibrary.org/b/id/13122059-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Nunca Mas: Informe de la Comision Nacional Sobre la Desaparicion de Personas",
         "titulo original": "Nunca Mas: Informe de la Comision Nacional Sobre la Desaparicion de Personas",
         "autor": "Conadep",
@@ -3962,7 +3962,7 @@
         "capa": ""
     },
     {
-        "isbn": "85-06-01414-X",
+        "isbn": "850601414X",
         "titulo": "Eram os Deuses Astronautas?",
         "titulo original": "Erinnerungen an die Zukunft: Ungelöste Rätsel der Vergangenheit",
         "autor": "Däniken, Erich von",
@@ -4018,7 +4018,7 @@
         "capa": "https://covers.openlibrary.org/b/id/8061032-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Viaje de un Naturalista Alrededor del Mundo",
         "titulo original": "Viaje de un Naturalista Alrededor del Mundo",
         "autor": "Darwin, Charles",
@@ -4116,7 +4116,7 @@
         "capa": "https://covers.openlibrary.org/b/id/6456880-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "The Blind Watchmaker",
         "titulo original": "The Blind Watchmaker",
         "autor": "Dawkins, Richard",
@@ -4172,7 +4172,7 @@
         "capa": "https://covers.openlibrary.org/b/id/8125936-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Aqui Moscou",
         "titulo original": "Aqui Moscu",
         "autor": "De La Maza, Bernardo",
@@ -4466,7 +4466,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Fundamentos de Matematica Elementar 10",
         "titulo original": "Fundamentos de Matematica Elementar 10",
         "autor": "Dolce, Osvaldo / Pompeo, Jose Nicolau",
@@ -4480,7 +4480,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Fundamentos de Matematica Elementar 9",
         "titulo original": "Fundamentos de Matematica Elementar 9",
         "autor": "Dolce, Osvaldo / Pompeo, Jose Nicolau",
@@ -4522,7 +4522,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Divina Comédia Ilustrada",
         "titulo original": "Divina Commedia",
         "autor": "Doré, Gustave",
@@ -4732,7 +4732,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Complexo de Cinderela",
         "titulo original": "The Cinderella Complex: Women's Hidden Fear of Independence",
         "autor": "Dowling, Colette",
@@ -4830,7 +4830,7 @@
         "capa": "https://covers.openlibrary.org/b/id/15244959-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Furacão Elis",
         "titulo original": "Furacão Elis",
         "autor": "Echeverria, Regina",
@@ -4858,7 +4858,7 @@
         "capa": "https://covers.openlibrary.org/b/id/6932352-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Estrutura Ausente",
         "titulo original": "La Strutura Assente",
         "autor": "Eco, Umberto",
@@ -4872,7 +4872,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Nome da Rosa",
         "titulo original": "Il nome della rosa",
         "autor": "Eco, Umberto",
@@ -5012,7 +5012,7 @@
         "capa": "https://covers.openlibrary.org/b/id/15158470-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "De Geração a Geração",
         "titulo original": "From Generation to Generation",
         "autor": "Eisenstadt, Shmauel N.",
@@ -5124,7 +5124,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "The Sound and the Fury / As I Lay Dying",
         "titulo original": "The Sound and the Fury / As I Lay Dying",
         "autor": "Faulkner, William",
@@ -5222,7 +5222,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Fábulas Fabulosas",
         "titulo original": "Fábulas Fabulosas",
         "autor": "Fernandes, Millôr",
@@ -5586,7 +5586,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "El Cuarto Protocolo",
         "titulo original": "The Forth Protocol",
         "autor": "Forsyth, Frederick",
@@ -5740,7 +5740,7 @@
         "capa": "https://covers.openlibrary.org/b/id/9984187-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Medo à Liberdade",
         "titulo original": "Escape from Freedom",
         "autor": "Fromm, Frich",
@@ -5880,7 +5880,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Era da Incerteza",
         "titulo original": "The Age of Uncertainty",
         "autor": "Galbraith\n, John Kenneth",
@@ -5950,7 +5950,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Ovos Brasil",
         "titulo original": "Ovos Brasil",
         "autor": "Galvão, Luiz",
@@ -6244,7 +6244,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Cuentos Ucranios",
         "titulo original": "",
         "autor": "Gogol, Nicolas",
@@ -6594,7 +6594,7 @@
         "capa": "https://covers.openlibrary.org/b/id/12178439-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Outro Lado da Colina",
         "titulo original": "The Other Side of the Hill",
         "autor": "Hart, Liddell",
@@ -6706,7 +6706,7 @@
         "capa": "https://covers.openlibrary.org/b/id/8731043-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Uma Breve História do Tempo",
         "titulo original": "A Brief History of Time",
         "autor": "Hawking, Stephen",
@@ -6804,7 +6804,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Antropologia Cultural: Man and His Works Tomo I",
         "titulo original": "Man and His Works: The Science of Cultural Anthropology",
         "autor": "Herskovits, Melville J.",
@@ -6832,7 +6832,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Lobo da Estepe",
         "titulo original": "Der Steppenwolf",
         "autor": "Hesse, Hermann",
@@ -6846,7 +6846,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Demian",
         "titulo original": "Die Geschichte von Emil Sinclairs Jugend",
         "autor": "Hesse, Hermann",
@@ -6860,7 +6860,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Gertrud",
         "titulo original": "",
         "autor": "Hesse, Hermann",
@@ -6902,7 +6902,7 @@
         "capa": "https://covers.openlibrary.org/b/id/5533213-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Treinamento Elementar Para Musicos",
         "titulo original": "Elementary Training for Musicians",
         "autor": "Hindemith, Paul",
@@ -7196,7 +7196,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Fundamentos de Matematica Elementar 3",
         "titulo original": "Fundamentos de Matematica Elementar 3",
         "autor": "Iezzi, Gelson",
@@ -7210,7 +7210,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Fundamentos de Matematica Elementar 6",
         "titulo original": "Fundamentos de Matematica Elementar 6",
         "autor": "Iezzi, Gelson",
@@ -7504,16 +7504,16 @@
         "capa": ""
     },
     {
-        "isbn": "",
+        "isbn": "9788520920909",
         "titulo": "",
-        "titulo original": "Jung, Carl Gustav",
-        "autor": "Pinho, Maria Lúcia",
+        "titulo original": "",
+        "autor": "Jung, Carl Gustav",
         "tradutor": "Nova Fronteira",
         "editora": "1964",
         "publicacao": "2008",
         "impressao": "2",
         "edicao": "Português",
-        "lingua": "9788520920909",
+        "lingua": "",
         "emprestado": "",
         "capa": ""
     },
@@ -7589,7 +7589,7 @@
     },
     {
         "isbn": "9788535915433",
-        "titulo": "Em Busca da Memória: O Nascimento de uma Nova Ciência da Mente‎",
+        "titulo": "Em Busca da Memória: O Nascimento de uma Nova Ciência da Mente",
         "titulo original": "In Search of Memory: The Emergence of a New Science of Mind",
         "autor": "Kandel, Eric R.",
         "tradutor": "Rubino, Rejane",
@@ -7896,7 +7896,7 @@
         "capa": "https://covers.openlibrary.org/b/id/12872633-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Prazer de Fotografar",
         "titulo original": "The Joy of Photography",
         "autor": "Kodak",
@@ -7910,7 +7910,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Zero e o Infinito",
         "titulo original": "Darkness at Noon",
         "autor": "Koestler, Arthur",
@@ -8092,7 +8092,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Doutrina de Buda",
         "titulo original": "The Teaching of Buddha",
         "autor": "Kyokai, Bukkyo Dendo",
@@ -8120,7 +8120,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Os países subdesenvolvidos",
         "titulo original": "Les Pays sous-développés",
         "autor": "Lacoste, Yves",
@@ -8134,7 +8134,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Saptamatr",
         "titulo original": "Saptamatr",
         "autor": "Lafer, Betty Mindlin e Galvão, Walnice Nogueira",
@@ -8232,7 +8232,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "La Conquista Aerea del Desierto",
         "titulo original": "La Conquista Aerea del Desierto",
         "autor": "Larra, raul",
@@ -8260,7 +8260,7 @@
         "capa": "https://covers.openlibrary.org/b/id/13918570-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Coronelismo, enxada e voto",
         "titulo original": "Coronelismo, enxada e voto",
         "autor": "Leal, Victor Nunes",
@@ -8288,7 +8288,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Conquista do Mar Oceano",
         "titulo original": "A Conquista do Mar Oceano",
         "autor": "Lefevrè, Virginia",
@@ -8470,7 +8470,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "No Japão: Impressões da Terra e da Gente",
         "titulo original": "No Japão: Impressões da Terra e da Gente",
         "autor": "Lima, Oliveira",
@@ -8624,7 +8624,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Carta Acerca da Tolerância / Dois Tratados sobre o Governo: Segundo Tratado / Ensaio acerca do Entendimento Humano",
         "titulo original": "A Letter Concerning Toleration / Two Treatises of Government: Second Treatise /  An Essay Concerning Human Understanding",
         "autor": "Locke, John",
@@ -9408,7 +9408,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Capital: Volume I",
         "titulo original": "Das Kapital, Kritik der politischen Ökonomie",
         "autor": "Marx, Karl",
@@ -9422,7 +9422,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Capital: Volume I - Tomo 2",
         "titulo original": "Das Kapital, Kritik der politischen Ökonomie",
         "autor": "Marx, Karl",
@@ -9436,7 +9436,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Capital: Volume II",
         "titulo original": "Das Kapital, Kritik der politischen Ökonomie",
         "autor": "Marx, Karl",
@@ -9450,7 +9450,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Capital: Volume III",
         "titulo original": "Das Kapital, Kritik der politischen Ökonomie",
         "autor": "Marx, Karl",
@@ -9464,7 +9464,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Capital: Volume III - Tomo 2",
         "titulo original": "Das Kapital, Kritik der politischen Ökonomie",
         "autor": "Marx, Karl",
@@ -9744,7 +9744,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Cours de Langue el de Civilisation Française I",
         "titulo original": "Cours de Langue el de Civilisation Française I",
         "autor": "Mauger, G.",
@@ -9758,7 +9758,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Cours de Langue el de Civilisation Française II",
         "titulo original": "Cours de Langue el de Civilisation Française II",
         "autor": "Mauger, G.",
@@ -9787,9 +9787,9 @@
     },
     {
         "isbn": "",
-        "titulo": ", W. Somerset",
+        "titulo": "",
         "titulo original": "Caiuby, Ligia Junqueira",
-        "autor": "Nova Cultural",
+        "autor": "W. Somerset",
         "tradutor": "1944",
         "editora": "1946",
         "publicacao": "1",
@@ -10080,7 +10080,7 @@
         "capa": "https://covers.openlibrary.org/b/id/4919088-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Pensadores Franceses: Classicos Jackson XII",
         "titulo original": "Pensadores Franceses: Classicos Jackson XII",
         "autor": "Rousseau, Montaigne / Descartes / Pascal / La Rouchefoucald / La Bruyère / Diderot / J. J.",
@@ -10108,7 +10108,7 @@
         "capa": "https://covers.openlibrary.org/b/id/15270477-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Ensaios: Vol I",
         "titulo original": "Essais",
         "autor": "Montaigne, Michel de",
@@ -10556,7 +10556,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Lolita",
         "titulo original": "Lolita",
         "autor": "Nabokov, Vladimir",
@@ -10766,7 +10766,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Gravidade, Buracos Negros e o Universo",
         "titulo original": "Gravity, Black Holes, and the Universe",
         "autor": "Nicolson, Iain",
@@ -11270,7 +11270,7 @@
         "capa": "https://covers.openlibrary.org/b/id/14614638-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Despertar dos Mágicos: Introdução ao Realismo Fantástico",
         "titulo original": "Le Matin des magiciens : introduction au réalisme fantastique",
         "autor": "Pauwels, Louis e Bergier, Jacques",
@@ -11480,7 +11480,7 @@
         "capa": "https://covers.openlibrary.org/b/id/13047508-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Informação, Linguagem e Comunicação",
         "titulo original": "Informação, Linguagem e Comunicação",
         "autor": "Pignatari, Decio",
@@ -11872,7 +11872,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Cidade e as Serras",
         "titulo original": "A Cidade e as Serras",
         "autor": "Queiros, Eça de",
@@ -11886,7 +11886,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O galo de ouro / A donzela e a moura torta",
         "titulo original": "O galo de ouro / A donzela e a moura torta",
         "autor": "Queiroz, Rachel",
@@ -11970,7 +11970,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "As Grande Civilizaçòes Desaparecidas",
         "titulo original": "As Grande Civilizaçòes Desaparecidas",
         "autor": "Digest, Reader`s",
@@ -12460,7 +12460,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Zélia, Uma Paixão",
         "titulo original": "Zélia, Uma Paixão",
         "autor": "Sabino, Fernando",
@@ -12474,7 +12474,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Grande Mentecapto",
         "titulo original": "O Grande Mentecapto",
         "autor": "Sabino, Fernando",
@@ -12488,7 +12488,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Deixa o Alfredo Falar!",
         "titulo original": "Deixa o Alfredo Falar!",
         "autor": "Sabino, Fernando",
@@ -12502,7 +12502,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Menino no Espelho",
         "titulo original": "O Menino no Espelho",
         "autor": "Sabino, Fernando",
@@ -12530,7 +12530,7 @@
         "capa": "https://covers.openlibrary.org/b/id/13090798-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Gato Sou Eu",
         "titulo original": "O Gato Sou Eu",
         "autor": "Sabino, Fernando",
@@ -12544,7 +12544,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Encontro das Águas",
         "titulo original": "O Encontro das Águas",
         "autor": "Sabino, Fernando",
@@ -12558,7 +12558,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Mulher do Vizinho",
         "titulo original": "A Mulher do Vizinho",
         "autor": "Sabino, Fernando",
@@ -12796,7 +12796,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Ernestina o un Cuento Sueco",
         "titulo original": "Ernestine, nouvelle suedoise",
         "autor": "Sade, Marquês de",
@@ -12838,7 +12838,7 @@
         "capa": ""
     },
     {
-        "isbn": "852190265-4",
+        "isbn": "8521902654",
         "titulo": "Cartas a Che Guevara: O mundo trinta anos depois",
         "titulo original": "Cartas a Che Guevara: O mundo trinta anos depois",
         "autor": "Sader, Emir",
@@ -13398,7 +13398,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "The Complete Works",
         "titulo original": "The Complete Works",
         "autor": "Shakespeare, William",
@@ -13706,7 +13706,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Investigação sobre a Natureza e as Causas da Riqueza das Nações / Princípios da economia política e tributação",
         "titulo original": "An Inquiry into the Nature and Causes of the Wealth of Nations / On the Principles of Political Economy and Taxation",
         "autor": "Smith, Adam / Ricardo, David",
@@ -13888,7 +13888,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Que é Comunismo / O Que é Filosofia",
         "titulo original": "O Que é Comunismo / O Que é Filosofia",
         "autor": "Spindel, Arnaldo / Prado Jr., Caio",
@@ -13972,7 +13972,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Rua das Ilusões Perdidas",
         "titulo original": "Cannery Row",
         "autor": "Steinbeck, John",
@@ -13986,7 +13986,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Filho Desejado",
         "titulo original": "Burning Bright",
         "autor": "Steinbeck, John",
@@ -14140,7 +14140,7 @@
         "capa": "https://covers.openlibrary.org/b/id/3908450-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Conversando Sobre Sexo",
         "titulo original": "Conversando Sobre Sexo",
         "autor": "Suplicy, Marta",
@@ -14154,7 +14154,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Yargo",
         "titulo original": "Yargo",
         "autor": "Susann, Jacqueline",
@@ -14168,7 +14168,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Perfume: História de um Assassino",
         "titulo original": "Das Parfum",
         "autor": "Suskind, Patrick",
@@ -14266,7 +14266,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "A Mulher do Próximo",
         "titulo original": "Thy Neighbor's Wife",
         "autor": "Talese, Gay",
@@ -14378,7 +14378,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Ecuaciones de la Fisica Matematica",
         "titulo original": "Уравнения математической физики",
         "autor": "Samarsky, Tijonov;",
@@ -14560,7 +14560,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Resurrección",
         "titulo original": "Воскресение",
         "autor": "Tolstoy, León",
@@ -14574,7 +14574,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "El Principe Nekliudoff",
         "titulo original": "",
         "autor": "Tolstoy, León",
@@ -14714,7 +14714,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Principe e o Mendigo",
         "titulo original": "The Prince and the Pauper",
         "autor": "Twain, Mark",
@@ -14854,7 +14854,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Para Gostar de Ler:  Vol 8-Contos",
         "titulo original": "Para Gostar de Ler:  Vol 8-Contos",
         "autor": "Varios",
@@ -14938,7 +14938,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Sombra de Reis Barbudos",
         "titulo original": "Sombra de Reis Barbudos",
         "autor": "Veiga, José J.",
@@ -14952,7 +14952,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Resto é Silencio",
         "titulo original": "O Resto é Silencio",
         "autor": "Verissimo, Erico",
@@ -14966,7 +14966,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Analista de Bagé",
         "titulo original": "O Analista de Bagé",
         "autor": "Verissimo, Luis Fernando",
@@ -15106,7 +15106,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Cartas Inglesas / Tratado de Metafísica / Dicionário Filosófico / O Filósofo Ignorante",
         "titulo original": "Lettres philosophiques / Dictionnaire philosophique",
         "autor": "Voltaire",
@@ -15260,7 +15260,7 @@
         "capa": "https://covers.openlibrary.org/b/id/10320321-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Terra Nua",
         "titulo original": "The Naked Country",
         "autor": "West, Morris",
@@ -15344,7 +15344,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Um Marido Idela / Salomé",
         "titulo original": "An Ideal Husband / Salomé",
         "autor": "Wilde, Oscar",
@@ -15414,7 +15414,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "O Príncipio do FIm",
         "titulo original": "The End of the Dream",
         "autor": "Wylie, Philip",
@@ -15610,7 +15610,7 @@
         "capa": "https://covers.openlibrary.org/b/id/10782692-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Vito Grandam",
         "titulo original": "Vito Grandam",
         "autor": "Ziraldo",
@@ -15890,7 +15890,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Ensaios",
         "titulo original": "Ensaios",
         "autor": "Ryle, Gilbert/ Austin, John Langshaw/  Quine, Willard Van Orman e Strawson, Peter Frederick",
@@ -15904,7 +15904,7 @@
         "capa": ""
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Textos selecionados",
         "titulo original": "Textos selecionados",
         "autor": "Saussure, Ferdinand de/ Jakobson, Roman/ Hjelmslev, Louis Trolle e Chomsky, Noam",
