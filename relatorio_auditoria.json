@@ -1,1495 +1,1495 @@
 {
-  "total_registros": 1213,
+  "total_registros": 1216,
   "reparos_sintaxe": [],
   "campos_realinhados": [],
-  "titulos_originais_preenchidos": 20,
+  "titulos_originais_preenchidos": 0,
   "isbns_invalidos": [
     {
-      "indice": 2,
-      "isbn_original": "9780226199971",
-      "isbn_limpo": "9780226199971",
-      "titulo": "",
-      "motivo": "digito_verificador_invalido"
+      "indice": 4,
+      "isbn_original": "",
+      "isbn_limpo": "",
+      "titulo": "Elements of Game Theory",
+      "motivo": "isbn_vazio"
     },
     {
-      "indice": 7,
-      "isbn_original": "9788531403885",
-      "isbn_limpo": "9788531403885",
-      "titulo": "",
-      "motivo": "digito_verificador_invalido"
+      "indice": 17,
+      "isbn_original": "--",
+      "isbn_limpo": "",
+      "titulo": "Methods of Statistical Analysis",
+      "motivo": "isbn_vazio"
     },
     {
-      "indice": 13,
-      "isbn_original": "9788531504775",
-      "isbn_limpo": "9788531504775",
-      "titulo": "",
-      "motivo": "digito_verificador_invalido"
+      "indice": 22,
+      "isbn_original": "--",
+      "isbn_limpo": "",
+      "titulo": "Noções de Estatística",
+      "motivo": "isbn_vazio"
     },
     {
-      "indice": 46,
+      "indice": 49,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Matemática Finita",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 47,
+      "indice": 50,
       "isbn_original": "0138341X",
       "isbn_limpo": "0138341X",
       "titulo": "Applied multivariate statistical analysis",
       "motivo": "tamanho_invalido (8 dígitos)"
     },
     {
-      "indice": 67,
+      "indice": 70,
       "isbn_original": "9780838522475",
       "isbn_limpo": "9780838522475",
       "titulo": "Essentials of neural science and behavior",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 69,
+      "indice": 72,
       "isbn_original": "070048584",
       "isbn_limpo": "070048584",
       "titulo": "Mechanics - Berkeley Physics Course - Volume 1",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 70,
+      "indice": 73,
       "isbn_original": "070048592",
       "isbn_limpo": "070048592",
       "titulo": "Electricity and Magnetism - Berkeley Physics Course - Volume 2",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 71,
+      "indice": 74,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Quantum Physics - Berkeley Physics Course - Volume 4",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 72,
+      "indice": 75,
       "isbn_original": "070048622",
       "isbn_limpo": "070048622",
       "titulo": "Statistical Physics - Berkeley Physics Course - Volume 5",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 82,
+      "indice": 85,
       "isbn_original": "978691083169",
       "isbn_limpo": "978691083169",
       "titulo": "Quantum Theory and Measurement",
       "motivo": "tamanho_invalido (12 dígitos)"
     },
     {
-      "indice": 85,
+      "indice": 88,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Implantação de elétrodos para o estudo eletrofisiológico do ciclo vigília-sono do rato",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 114,
+      "indice": 117,
       "isbn_original": "9788599296616",
       "isbn_limpo": "9788599296616",
       "titulo": "Praticamente inofensiva",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 118,
+      "indice": 121,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Notas de Literatura",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 121,
+      "indice": 124,
       "isbn_original": "9788561137388",
       "isbn_limpo": "9788561137388",
       "titulo": "Jockey",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 125,
+      "indice": 128,
       "isbn_original": "9788569536336",
       "isbn_limpo": "9788569536336",
       "titulo": "Negritude",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 129,
+      "indice": 132,
       "isbn_original": "9788511012869",
       "isbn_limpo": "9788511012869",
       "titulo": "O Que é História da Ciência",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 131,
+      "indice": 134,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Casa dos Espíritos",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 141,
+      "indice": 144,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Espumas Flutuantes",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 142,
+      "indice": 145,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Farda, Fardão, Camisola de Dormir",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 143,
+      "indice": 146,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Tieta do Agreste",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 146,
+      "indice": 149,
       "isbn_original": "853457859",
       "isbn_limpo": "853457859",
       "titulo": "Eurocentrism",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 157,
+      "indice": 160,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Os Condenados",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 158,
+      "indice": 161,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Torturas e maus-tratos no Brasil",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 160,
+      "indice": 163,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A rebeldia do trabalho: o confronto operário no ABC Paulista: as greves de 1978/80",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 168,
+      "indice": 171,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Condição Humana",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 177,
+      "indice": 180,
       "isbn_original": "9788575593079",
       "isbn_limpo": "9788575593079",
       "titulo": "Cypherpunks: Liberdade e o Futuro da Internet",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 180,
+      "indice": 183,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Sete Contos",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 185,
+      "indice": 188,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Helena",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 194,
+      "indice": 197,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Noite Na Taverna",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 195,
+      "indice": 198,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Lira dos Vinte Anos",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 199,
+      "indice": 202,
       "isbn_original": "9788763560339",
       "isbn_limpo": "9788763560339",
       "titulo": "Ilusões Perdidas",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 203,
+      "indice": 206,
       "isbn_original": "9788591965269",
       "isbn_limpo": "9788591965269",
       "titulo": "Rota 66, a história da polícia que mata",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 204,
+      "indice": 207,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Em Tom de Conversa",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 205,
+      "indice": 208,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Álgebra Linear",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 208,
+      "indice": 211,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Recordações do Escrivão Isaías Caminha",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 218,
+      "indice": 221,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Rebelião de Lúcifer",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 219,
+      "indice": 222,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Operação Cavalo de Tróia",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 222,
+      "indice": 225,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Tratado Sobre os Principios do Conhecimento Humano / Investigação Acerca do Entendimento Humano / Ensaios Morais, Politicos e Literarios",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 228,
+      "indice": 231,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Exorcista",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 230,
+      "indice": 233,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Austeridade: A história de uma ideia perigosa",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 231,
+      "indice": 234,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Sonetos Completos",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 242,
+      "indice": 245,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Física Atómica",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 246,
+      "indice": 249,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Science et religion dans la philosophie contemporaine",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 248,
+      "indice": 251,
       "isbn_original": "9781300033560",
       "isbn_limpo": "9781300033560",
       "titulo": "The New New Journalism: Conversations with America's Best Nonfiction Writers on Their Craft",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 252,
+      "indice": 255,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Não Verás País Nenhum",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 257,
+      "indice": 260,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Sobre o Infinito, o Universo e os Mundos / O Ensaiador / A Cidade do Sol",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 258,
+      "indice": 261,
       "isbn_original": "9788525907247",
       "isbn_limpo": "9788525907247",
       "titulo": "Breve História de Quase Tudo",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 264,
+      "indice": 267,
       "isbn_original": "9788579392910",
       "isbn_limpo": "9788579392910",
       "titulo": "Marxismo sociológico: quatro países, quatro décadas, quatro grandes transformações e uma tradição crítica",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 265,
+      "indice": 268,
       "isbn_original": "226080374",
       "isbn_limpo": "226080374",
       "titulo": "Marxist Inquiries: Studies of Labor, Class, and States",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 272,
+      "indice": 275,
       "isbn_original": "978835916997",
       "isbn_limpo": "978835916997",
       "titulo": "Um General na Biblioteca",
       "motivo": "tamanho_invalido (12 dígitos)"
     },
     {
-      "indice": 278,
+      "indice": 281,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "La Peste",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 293,
+      "indice": 296,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Incrível Roubo da Loteca",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 294,
+      "indice": 297,
       "isbn_original": "9788576572569",
       "isbn_limpo": "9788576572569",
       "titulo": "Eu Estou Vivo e Vocês Estão Mortos: A vida de Philip K. Dick",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 297,
+      "indice": 300,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Poemas de Um Só",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 308,
+      "indice": 311,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "História: Antiga e Medieval",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 316,
+      "indice": 319,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "El Loco",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 318,
+      "indice": 321,
       "isbn_original": "978958771399426",
       "isbn_limpo": "978958771399426",
       "titulo": "Linguagem e Mente",
       "motivo": "tamanho_invalido (15 dígitos)"
     },
     {
-      "indice": 321,
+      "indice": 324,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "El Template de Nasse House",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 322,
+      "indice": 325,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 326,
+      "indice": 329,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Tai-Pan",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 328,
+      "indice": 331,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Revolução Iraniana",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 334,
+      "indice": 337,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Nunca Mas: Informe de la Comision Nacional Sobre la Desaparicion de Personas",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 342,
+      "indice": 345,
       "isbn_original": "978540502253",
       "isbn_limpo": "978540502253",
       "titulo": "O Perseguidor",
       "motivo": "tamanho_invalido (12 dígitos)"
     },
     {
-      "indice": 363,
+      "indice": 366,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Viaje de un Naturalista Alrededor del Mundo",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 368,
+      "indice": 371,
       "isbn_original": "9671725823",
       "isbn_limpo": "9671725823",
       "titulo": "MIles: The Autobiography",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 370,
+      "indice": 373,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "The Blind Watchmaker",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 374,
+      "indice": 377,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Aqui Moscou",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 379,
+      "indice": 382,
       "isbn_original": "9788526008838",
       "isbn_limpo": "9788526008838",
       "titulo": "Cora Coralina",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 395,
+      "indice": 398,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Fundamentos de Matematica Elementar 10",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 396,
+      "indice": 399,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Fundamentos de Matematica Elementar 9",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 399,
+      "indice": 402,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Divina Comédia Ilustrada",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 410,
+      "indice": 413,
       "isbn_original": "9788571262087",
       "isbn_limpo": "9788571262087",
       "titulo": "Crime e Castigo",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 414,
+      "indice": 417,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Complexo de Cinderela",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 421,
+      "indice": 424,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Furacão Elis",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 423,
+      "indice": 426,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Estrutura Ausente",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 424,
+      "indice": 427,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Nome da Rosa",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 434,
+      "indice": 437,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "De Geração a Geração",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 440,
+      "indice": 443,
       "isbn_original": "9786586492205",
       "isbn_limpo": "9786586492205",
       "titulo": "Pele negra, máscaras brancas",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 441,
+      "indice": 444,
       "isbn_original": "9788539502483",
       "isbn_limpo": "9788539502483",
       "titulo": "Uma Breve História da Ciência",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 442,
+      "indice": 445,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "The Sound and the Fury / As I Lay Dying",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 449,
+      "indice": 452,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Fábulas Fabulosas",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 454,
+      "indice": 457,
       "isbn_original": "9788521216269",
       "isbn_limpo": "9788521216269",
       "titulo": "Por Que o Café Esfria Tão Rápido?",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 458,
+      "indice": 461,
       "isbn_original": "393316041",
       "isbn_limpo": "393316041",
       "titulo": "Surely You're Joking, Mr. Feynman",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 467,
+      "indice": 470,
       "isbn_original": "671204971",
       "isbn_limpo": "671204971",
       "titulo": "Time and Again",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 475,
+      "indice": 478,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "El Cuarto Protocolo",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 484,
+      "indice": 487,
       "isbn_original": "978853403279",
       "isbn_limpo": "978853403279",
       "titulo": "Principios de Eletrodinâmica Clássica",
       "motivo": "tamanho_invalido (12 dígitos)"
     },
     {
-      "indice": 486,
+      "indice": 489,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Medo à Liberdade",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 496,
+      "indice": 499,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Era da Incerteza",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 501,
+      "indice": 504,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Ovos Brasil",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 522,
+      "indice": 525,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Cuentos Ucranios",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 531,
+      "indice": 534,
       "isbn_original": "978853520802",
       "isbn_limpo": "978853520802",
       "titulo": "A Realidade Oculta: Universos Paralelos e as Leis Profundas do Universo",
       "motivo": "tamanho_invalido (12 dígitos)"
     },
     {
-      "indice": 547,
+      "indice": 550,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Outro Lado da Colina",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 555,
+      "indice": 558,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Uma Breve História do Tempo",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 558,
+      "indice": 561,
       "isbn_original": "9788535704585",
       "isbn_limpo": "9788535704585",
       "titulo": "Fundamentos de Matematica Elementar 5",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 559,
+      "indice": 562,
       "isbn_original": "9789505577659",
       "isbn_limpo": "9789505577659",
       "titulo": "El Ser y el Tiempo",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 562,
+      "indice": 565,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Antropologia Cultural: Man and His Works Tomo I",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 564,
+      "indice": 567,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Lobo da Estepe",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 565,
+      "indice": 568,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Demian",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 566,
+      "indice": 569,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Gertrud",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 569,
+      "indice": 572,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Treinamento Elementar Para Musicos",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 573,
+      "indice": 576,
       "isbn_original": "9788677531",
       "isbn_limpo": "9788677531",
       "titulo": "A Era das Revoluções",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 574,
+      "indice": 577,
       "isbn_original": "9788677531011",
       "isbn_limpo": "9788677531011",
       "titulo": "A Era do Capital",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 575,
+      "indice": 578,
       "isbn_original": "9788677531004",
       "isbn_limpo": "9788677531004",
       "titulo": "A Era dos Impérios",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 585,
+      "indice": 588,
       "isbn_original": "9780242025773",
       "isbn_limpo": "9780242025773",
       "titulo": "A Long Way Down",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 590,
+      "indice": 593,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Fundamentos de Matematica Elementar 3",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 591,
+      "indice": 594,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Fundamentos de Matematica Elementar 6",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 640,
+      "indice": 643,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Prazer de Fotografar",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 641,
+      "indice": 644,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Zero e o Infinito",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 654,
+      "indice": 657,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Doutrina de Buda",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 656,
+      "indice": 659,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Os países subdesenvolvidos",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 657,
+      "indice": 660,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Saptamatr",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 664,
+      "indice": 667,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "La Conquista Aerea del Desierto",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 666,
+      "indice": 669,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Coronelismo, enxada e voto",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 667,
+      "indice": 670,
       "isbn_original": "446310786",
       "isbn_limpo": "446310786",
       "titulo": "To Kill a Mockingbird",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 668,
+      "indice": 671,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Conquista do Mar Oceano",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 681,
+      "indice": 684,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "No Japão: Impressões da Terra e da Gente",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 682,
+      "indice": 685,
       "isbn_original": "23708301",
       "isbn_limpo": "23708301",
       "titulo": "Statistical Theory",
       "motivo": "tamanho_invalido (8 dígitos)"
     },
     {
-      "indice": 692,
+      "indice": 695,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Carta Acerca da Tolerância / Dois Tratados sobre o Governo: Segundo Tratado / Ensaio acerca do Entendimento Humano",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 698,
+      "indice": 701,
       "isbn_original": "978531416606",
       "isbn_limpo": "978531416606",
       "titulo": "Contornos do (In)visível: Racismo e Estética na Pintura Brasileira (1850-1940)",
       "motivo": "tamanho_invalido (12 dígitos)"
     },
     {
-      "indice": 701,
+      "indice": 704,
       "isbn_original": "743243595",
       "isbn_limpo": "743243595",
       "titulo": "A Vanished World: Medieval Spain's Golden Age of Enlightment",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 703,
+      "indice": 706,
       "isbn_original": "9788501067113",
       "isbn_limpo": "9788501067113",
       "titulo": "Perdas e Ganhos",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 710,
+      "indice": 713,
       "isbn_original": "9788635921700",
       "isbn_limpo": "9788635921700",
       "titulo": "Marighella: O Guerrilheiro Que Incendiou o Mundo",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 718,
+      "indice": 721,
       "isbn_original": "978857613268",
       "isbn_limpo": "978857613268",
       "titulo": "Clic 4",
       "motivo": "tamanho_invalido (12 dígitos)"
     },
     {
-      "indice": 721,
+      "indice": 724,
       "isbn_original": "9788596536949",
       "isbn_limpo": "9788596536949",
       "titulo": "Pátria socialista ou morte: marxismo latino-americano e caribenho",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 727,
+      "indice": 730,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Revolução Venezuelana",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 747,
+      "indice": 750,
       "isbn_original": "8586052025",
       "isbn_limpo": "8586052025",
       "titulo": "Arquivo X: 3. Terrível Simetria",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 748,
+      "indice": 751,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Capital: Volume I",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 749,
+      "indice": 752,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Capital: Volume I - Tomo 2",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 750,
+      "indice": 753,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Capital: Volume II",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 751,
+      "indice": 754,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Capital: Volume III",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 752,
+      "indice": 755,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Capital: Volume III - Tomo 2",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 765,
+      "indice": 768,
       "isbn_original": "9788575934231",
       "isbn_limpo": "9788575934231",
       "titulo": "Manifesto Comunista",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 769,
+      "indice": 772,
       "isbn_original": "9788557171776",
       "isbn_limpo": "9788557171776",
       "titulo": "Crítica do Fascismo",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 770,
+      "indice": 773,
       "isbn_original": "20934009",
       "isbn_limpo": "20934009",
       "titulo": "A History of the Sciences",
       "motivo": "tamanho_invalido (8 dígitos)"
     },
     {
-      "indice": 771,
+      "indice": 774,
       "isbn_original": "97885205879",
       "isbn_limpo": "97885205879",
       "titulo": "Manual de Limpeza de um Monge Budista",
       "motivo": "tamanho_invalido (11 dígitos)"
     },
     {
-      "indice": 772,
+      "indice": 775,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Cours de Langue el de Civilisation Française I",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 773,
+      "indice": 776,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Cours de Langue el de Civilisation Française II",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 774,
+      "indice": 777,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Fio da Navalha",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 775,
+      "indice": 778,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 782,
+      "indice": 785,
       "isbn_original": "743225708",
       "isbn_limpo": "743225708",
       "titulo": "Bringing Down the House",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 785,
+      "indice": 788,
       "isbn_original": "9872077506",
       "isbn_limpo": "9872077506",
       "titulo": "El Mundo del Sexo",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 786,
+      "indice": 789,
       "isbn_original": "450278",
       "isbn_limpo": "450278",
       "titulo": "Eletrônica Vol. 1",
       "motivo": "tamanho_invalido (6 dígitos)"
     },
     {
-      "indice": 787,
+      "indice": 790,
       "isbn_original": "450298",
       "isbn_limpo": "450298",
       "titulo": "Eletrônica Vol. 1",
       "motivo": "tamanho_invalido (6 dígitos)"
     },
     {
-      "indice": 796,
+      "indice": 799,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Pensadores Franceses: Classicos Jackson XII",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 798,
+      "indice": 801,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Ensaios: Vol I",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 806,
+      "indice": 809,
       "isbn_original": "97888531405785",
       "isbn_limpo": "97888531405785",
       "titulo": "Meninos, Poetas & Heróis",
       "motivo": "tamanho_invalido (14 dígitos)"
     },
     {
-      "indice": 830,
+      "indice": 833,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Lolita",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 845,
+      "indice": 848,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Gravidade, Buracos Negros e o Universo",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 881,
+      "indice": 884,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Despertar dos Mágicos: Introdução ao Realismo Fantástico",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 891,
+      "indice": 894,
       "isbn_original": "9788525415322",
       "isbn_limpo": "9788525415322",
       "titulo": "Poemas de Alberto Caeiro",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 896,
+      "indice": 899,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Informação, Linguagem e Comunicação",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 916,
+      "indice": 919,
       "isbn_original": "9788635919622",
       "isbn_limpo": "9788635919622",
       "titulo": "Formação do Brasil Contemporâneo",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 921,
+      "indice": 924,
       "isbn_original": "9878498353624",
       "isbn_limpo": "9878498353624",
       "titulo": "Neurociencia",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 924,
+      "indice": 927,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Cidade e as Serras",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 925,
+      "indice": 928,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O galo de ouro / A donzela e a moura torta",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 931,
+      "indice": 934,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "As Grande Civilizaçòes Desaparecidas",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 937,
+      "indice": 940,
       "isbn_original": "9788535908710",
       "isbn_limpo": "9788535908710",
       "titulo": "O Povo Brasileiro",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 958,
+      "indice": 961,
       "isbn_original": "9780671203231",
       "isbn_limpo": "9780671203231",
       "titulo": "Why I am Not a Christian and other essays on religion and related subjects",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 966,
+      "indice": 969,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Zélia, Uma Paixão",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 967,
+      "indice": 970,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Grande Mentecapto",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 968,
+      "indice": 971,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Deixa o Alfredo Falar!",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 969,
+      "indice": 972,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Menino no Espelho",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 971,
+      "indice": 974,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Gato Sou Eu",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 972,
+      "indice": 975,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Encontro das Águas",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 973,
+      "indice": 976,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Mulher do Vizinho",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 977,
+      "indice": 980,
       "isbn_original": "9788571646287",
       "isbn_limpo": "9788571646287",
       "titulo": "Tempo de Despertar",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 990,
+      "indice": 993,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Ernestina o un Cuento Sueco",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 996,
+      "indice": 999,
       "isbn_original": "394502949",
       "isbn_limpo": "394502949",
       "titulo": "Cosmos",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 1004,
+      "indice": 1007,
       "isbn_original": "553149660",
       "isbn_limpo": "553149660",
       "titulo": "The Catcher in the Rye",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 1012,
+      "indice": 1015,
       "isbn_original": "9788535903046",
       "isbn_limpo": "9788535903046",
       "titulo": "O Homem Duplicado",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 1033,
+      "indice": 1036,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "The Complete Works",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1034,
+      "indice": 1037,
       "isbn_original": "192834878",
       "isbn_limpo": "192834878",
       "titulo": "Frankenstein",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 1045,
+      "indice": 1048,
       "isbn_original": "380713330",
       "isbn_limpo": "380713330",
       "titulo": "Animal Liberation",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 1047,
+      "indice": 1050,
       "isbn_original": "879759666",
       "isbn_limpo": "879759666",
       "titulo": "How Are We to Live?",
       "motivo": "tamanho_invalido (9 dígitos)"
     },
     {
-      "indice": 1053,
+      "indice": 1056,
       "isbn_original": "9788578812890",
       "isbn_limpo": "9788578812890",
       "titulo": "Alimentação sem carne",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 1055,
+      "indice": 1058,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Investigação sobre a Natureza e as Causas da Riqueza das Nações / Princípios da economia política e tributação",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1062,
+      "indice": 1065,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Homem em Busca de Deus",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1063,
+      "indice": 1066,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1068,
+      "indice": 1071,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Que é Comunismo / O Que é Filosofia",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1074,
+      "indice": 1077,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Rua das Ilusões Perdidas",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1075,
+      "indice": 1078,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Filho Desejado",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1079,
+      "indice": 1082,
       "isbn_original": "84376012207",
       "isbn_limpo": "84376012207",
       "titulo": "Siete Teorias de la Naturaleza Humana",
       "motivo": "tamanho_invalido (11 dígitos)"
     },
     {
-      "indice": 1084,
+      "indice": 1087,
       "isbn_original": "978531415272",
       "isbn_limpo": "978531415272",
       "titulo": "Cego é Aquele Que Só Vê a Bola: O Futebol Paulistano e a Formação de Corinthians, Palmeiras e São Paulo",
       "motivo": "tamanho_invalido (12 dígitos)"
     },
     {
-      "indice": 1086,
+      "indice": 1089,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Conversando Sobre Sexo",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1087,
+      "indice": 1090,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Yargo",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1088,
+      "indice": 1091,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Perfume: História de um Assassino",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1094,
+      "indice": 1097,
       "isbn_original": "978141034591",
       "isbn_limpo": "978141034591",
       "titulo": "The Black Swan: The Impact of the Highly Improbable",
       "motivo": "tamanho_invalido (12 dígitos)"
     },
     {
-      "indice": 1095,
+      "indice": 1098,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Mulher do Próximo",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1097,
+      "indice": 1100,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Heitor Villa-Lobos: vida e obra",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1103,
+      "indice": 1106,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Ecuaciones de la Fisica Matematica",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1116,
+      "indice": 1119,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Resurrección",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1117,
+      "indice": 1120,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "El Principe Nekliudoff",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1127,
+      "indice": 1130,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Principe e o Mendigo",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1137,
+      "indice": 1140,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Para Gostar de Ler:  Vol 8-Contos",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1143,
+      "indice": 1146,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Sombra de Reis Barbudos",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1144,
+      "indice": 1147,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Resto é Silencio",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1145,
+      "indice": 1148,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Analista de Bagé",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1150,
+      "indice": 1153,
       "isbn_original": "9788508067976",
       "isbn_limpo": "9788508067976",
       "titulo": "Auto da Barca do Inferno/Farsa de Inês Pereira/auto da Índia",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 1153,
+      "indice": 1156,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "A Revolução Coreana",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1155,
+      "indice": 1158,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Cartas Inglesas / Tratado de Metafísica / Dicionário Filosófico / O Filósofo Ignorante",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1156,
+      "indice": 1159,
       "isbn_original": "9780724413518",
       "isbn_limpo": "9780724413518",
       "titulo": "A Revolução Francesa: 1789-1799",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 1166,
+      "indice": 1169,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Terra Nua",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1172,
+      "indice": 1175,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Um Marido Idela / Salomé",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1175,
+      "indice": 1178,
       "isbn_original": "74504789",
       "isbn_limpo": "74504789",
       "titulo": "Economia",
       "motivo": "tamanho_invalido (8 dígitos)"
     },
     {
-      "indice": 1177,
+      "indice": 1180,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "O Príncipio do FIm",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1183,
+      "indice": 1186,
       "isbn_original": "857449007X",
       "isbn_limpo": "857449007X",
       "titulo": "Musashi Volume 1",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 1186,
+      "indice": 1189,
       "isbn_original": "9788574846642",
       "isbn_limpo": "9788574846642",
       "titulo": "A Quimica Entre Nos",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 1191,
+      "indice": 1194,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Vito Grandam",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1194,
+      "indice": 1197,
       "isbn_original": "9786556128650",
       "isbn_limpo": "9786556128650",
       "titulo": "Corpo, Tesão & Capital",
       "motivo": "digito_verificador_invalido"
     },
     {
-      "indice": 1195,
+      "indice": 1198,
       "isbn_original": ";047130932X",
       "isbn_limpo": ";047130932X",
       "titulo": "Classical Electrodynamics",
       "motivo": "tamanho_invalido (11 dígitos)"
     },
     {
-      "indice": 1211,
+      "indice": 1214,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Ensaios",
       "motivo": "isbn_vazio"
     },
     {
-      "indice": 1212,
+      "indice": 1215,
       "isbn_original": "",
       "isbn_limpo": "",
       "titulo": "Textos selecionados",
@@ -1500,3405 +1500,3382 @@
     "9788537815120": [
       {
         "indice": 1,
-        "titulo": "",
-        "autor": ""
+        "titulo": "Estatística",
+        "autor": "Wheelan, Charles J."
       },
       {
-        "indice": 1167,
+        "indice": 1170,
         "titulo": "Estatística",
         "autor": "Wheelan, Charles"
       }
     ],
     "9780198522263": [
       {
-        "indice": 6,
-        "titulo": "",
-        "autor": ""
+        "indice": 7,
+        "titulo": "Time series",
+        "autor": "Diggle, Peter J."
       },
       {
-        "indice": 390,
+        "indice": 393,
         "titulo": "Time Series: A Biostatistical Introduction",
         "autor": "Diggle, Peter J."
       }
     ],
     "9780762435647": [
       {
-        "indice": 36,
+        "indice": 39,
         "titulo": "A stubbornly persistent illusion",
         "autor": "Einstein, Albert"
       },
       {
-        "indice": 552,
+        "indice": 555,
         "titulo": "A Stubbornly Persistent Illusion: The Essential Scientific Works of Albert Einstein",
         "autor": "Hawking, Stephen"
       }
     ],
     "9788536300924": [
       {
-        "indice": 43,
+        "indice": 46,
         "titulo": "Bioestatística",
         "autor": "Callegari-Jacques, Sidia M."
       },
       {
-        "indice": 271,
+        "indice": 274,
         "titulo": "Bioestatística: Princípios e aplicações",
         "autor": "Callegari-Jacques, Sidia M."
       }
     ],
     "9788520934234": [
       {
-        "indice": 154,
+        "indice": 157,
         "titulo": "Macunaíma",
         "autor": "Andrade, Mário de"
       },
       {
-        "indice": 155,
+        "indice": 158,
         "titulo": "Poesias Completas : Volume 1",
         "autor": "Andrade, Mário de"
       }
     ],
     "8535106952": [
       {
-        "indice": 166,
+        "indice": 169,
         "titulo": "Obras",
         "autor": "Aquino, Tomás de"
       },
       {
-        "indice": 418,
+        "indice": 421,
         "titulo": "A História da Filosofia",
         "autor": "Durant, Will"
       },
       {
-        "indice": 797,
+        "indice": 800,
         "titulo": "Ensaios, Volume 1",
         "autor": "Montaigne, Miche/"
       }
     ],
     "8574021946": [
       {
-        "indice": 260,
+        "indice": 263,
         "titulo": "Visão do Paraíso: Os motivos edênicos no descobrimento e colonização do Brasi",
         "autor": "Buarque de Holanda, Sérgio"
       },
       {
-        "indice": 282,
+        "indice": 285,
         "titulo": "Literatura e sociedade: estudos de teoria e história literária",
         "autor": "Candido, Antonio"
       }
     ],
     "9788535924626": [
       {
-        "indice": 285,
+        "indice": 288,
         "titulo": "Bonecas Russas",
         "autor": "Cardoso, Eliana"
       },
       {
-        "indice": 669,
+        "indice": 672,
         "titulo": "Toda Poesia",
         "autor": "Leminski, Paulo"
       },
       {
-        "indice": 670,
+        "indice": 673,
         "titulo": "Vida",
         "autor": "Leminski, Paulo"
       }
     ],
     "9788575595657": [
       {
-        "indice": 366,
+        "indice": 369,
         "titulo": "Mulheres, Cultura e Política",
         "autor": "Davis, Angela"
       },
       {
-        "indice": 367,
+        "indice": 370,
         "titulo": "Uma Autobiografia",
         "autor": "Davis, Angela"
       }
     ],
     "9788525417466": [
       {
-        "indice": 448,
+        "indice": 451,
         "titulo": "Kaos",
         "autor": "Fernandes, Millôr"
       },
       {
-        "indice": 788,
+        "indice": 791,
         "titulo": "Kaos",
         "autor": "Fernandes, Millôr"
       }
     ],
     "9788577802593": [
       {
-        "indice": 460,
+        "indice": 463,
         "titulo": "Dicas de Física",
         "autor": "Feynman, Richard/  Gottlieb, Michael e Leighton, Ralph"
       },
       {
-        "indice": 461,
+        "indice": 464,
         "titulo": "Lições de Física: Volume I",
         "autor": "Feynman, Richard/ Leighton, Robert B. e Sands, Matthew"
       },
       {
-        "indice": 462,
+        "indice": 465,
         "titulo": "Lições de Física: Volume II",
         "autor": "Feynman, Richard/ Leighton, Robert B. e Sands, Matthew"
       },
       {
-        "indice": 463,
+        "indice": 466,
         "titulo": "Lições de Física: Volume III",
         "autor": "Feynman, Richard/ Leighton, Robert B. e Sands, Matthew"
       }
     ],
     "9788520920909": [
       {
-        "indice": 611,
+        "indice": 614,
         "titulo": "O Homem e os Seus Símbolos",
         "autor": "Jung, Carl Gustav"
       },
       {
-        "indice": 612,
+        "indice": 615,
         "titulo": "",
         "autor": "Jung, Carl Gustav"
       }
     ],
     "9788535924466": [
       {
-        "indice": 648,
+        "indice": 651,
         "titulo": "A Insustentável Levesa do Ser",
         "autor": "Kundera, Milan"
       },
       {
-        "indice": 649,
+        "indice": 652,
         "titulo": "Risíveis Amores",
         "autor": "Kundera, Milan"
       },
       {
-        "indice": 650,
+        "indice": 653,
         "titulo": "A Identidade",
         "autor": "Kundera, Milan"
       },
       {
-        "indice": 651,
+        "indice": 654,
         "titulo": "A Lentidão",
         "autor": "Kundera, Milan"
       },
       {
-        "indice": 652,
+        "indice": 655,
         "titulo": "A Brincadeira",
         "autor": "Kundera, Milan"
       }
     ],
     "9789879085332": [
       {
-        "indice": 859,
+        "indice": 862,
         "titulo": "El Eternauta",
         "autor": "Oesterheld, Héctor G y López, Francisco S."
       },
       {
-        "indice": 860,
+        "indice": 863,
         "titulo": "El Eternauta",
         "autor": "Oesterheld, Héctor Germán y López, Francisco Solano"
       }
     ],
     "9788535921083": [
       {
-        "indice": 1057,
+        "indice": 1060,
         "titulo": "O Xangô de Baker Street",
         "autor": "Soares, Jô"
       },
       {
-        "indice": 1058,
+        "indice": 1061,
         "titulo": "O Homem Que Matou Getúlio Vargas",
         "autor": "Soares, Jô"
       },
       {
-        "indice": 1059,
+        "indice": 1062,
         "titulo": "Assassinato na Academia Brasileira de Letras",
         "autor": "Soares, Jô"
       },
       {
-        "indice": 1060,
+        "indice": 1063,
         "titulo": "As Enganadas",
         "autor": "Soares, Jô"
       }
     ],
     "9788521614623": [
       {
-        "indice": 1104,
+        "indice": 1107,
         "titulo": "Fisica para Cientistas e Engenheiros Vol. 1: Mecanica, Oscilaçoes e Ondas, Termodinamica",
         "autor": "Tipler, Paul A. e Mosca, Gene"
       },
       {
-        "indice": 1105,
+        "indice": 1108,
         "titulo": "Fisica para Cientistas e Engenheiros Vol. 2: Eletricidade e Magnetismo, Ótica",
         "autor": "Tipler, Paul A. e Mosca, Gene"
       },
       {
-        "indice": 1106,
+        "indice": 1109,
         "titulo": "Fisica para Cientistas e Engenheiros Vol. 3: Fisica Moderna: Mecanica Quantica, Relatividade e a Estrutura da Matéria",
         "autor": "Tipler, Paul A. e Mosca, Gene"
       }
     ],
     "9879525647": [
       {
-        "indice": 1123,
+        "indice": 1126,
         "titulo": "Historia de la revolución Rusa Tomo I",
         "autor": "Trotsky, León"
       },
       {
-        "indice": 1124,
+        "indice": 1127,
         "titulo": "Historia de la revolución Rusa Tomo II",
         "autor": "Trotsky, León"
       },
       {
-        "indice": 1125,
+        "indice": 1128,
         "titulo": "Historia de la revolución Rusa Tomo III",
         "autor": "Trotsky, León"
       }
     ]
   },
-  "registros_vazios": [
-    {
-      "indice": 2,
-      "isbn": "9780226199971"
-    },
-    {
-      "indice": 7,
-      "isbn": "9788531403885"
-    },
-    {
-      "indice": 13,
-      "isbn": "9788531504775"
-    }
-  ],
+  "registros_vazios": [],
   "sem_capa_apos_busca": [
     {
-      "indice": 2,
-      "isbn": "9780226199971",
-      "titulo": ""
-    },
-    {
-      "indice": 6,
+      "indice": 7,
       "isbn": "9780198522263",
       "titulo": "Time series"
     },
     {
-      "indice": 7,
-      "isbn": "9788531403885",
-      "titulo": ""
+      "indice": 14,
+      "isbn": "9788531406775",
+      "titulo": "Noções de Probabilidade e Estatística"
     },
     {
-      "indice": 13,
-      "isbn": "9788531504775",
-      "titulo": ""
-    },
-    {
-      "indice": 18,
+      "indice": 20,
       "isbn": "9780521398381",
       "titulo": "The Empire of chance"
     },
     {
-      "indice": 26,
+      "indice": 29,
       "isbn": "9788536300528",
       "titulo": "Memória: Da Mente As Moléculas"
     },
     {
-      "indice": 37,
+      "indice": 40,
       "isbn": "9788576059288",
       "titulo": "Biofísica: Conceitos e Aplicações"
     },
     {
-      "indice": 42,
+      "indice": 45,
       "isbn": "9789723110432",
       "titulo": "Estatística bayesiana"
     },
     {
-      "indice": 43,
+      "indice": 46,
       "isbn": "9788536300924",
       "titulo": "Bioestatística"
     },
     {
-      "indice": 47,
+      "indice": 50,
       "isbn": "0138341X",
       "titulo": "Applied multivariate statistical analysis"
     },
     {
-      "indice": 53,
+      "indice": 56,
       "isbn": "9788536307299",
       "titulo": "Estatística Não-paramétrica Para Cências Do Cmportamento"
     },
     {
-      "indice": 54,
+      "indice": 57,
       "isbn": "9788573793154",
       "titulo": "Fisiopatologia clinica do sistema nervoso: fundamentos da semiologia"
     },
     {
-      "indice": 55,
+      "indice": 58,
       "isbn": "9788573798548",
       "titulo": "Neurofisiologia clinica: principios basicos e aplicações"
     },
     {
-      "indice": 56,
+      "indice": 59,
       "isbn": "9788520413920",
       "titulo": "Neurociência do Comportamento"
     },
     {
-      "indice": 67,
+      "indice": 70,
       "isbn": "9780838522475",
       "titulo": "Essentials of neural science and behavior"
     },
     {
-      "indice": 69,
+      "indice": 72,
       "isbn": "070048584",
       "titulo": "Mechanics - Berkeley Physics Course - Volume 1"
     },
     {
-      "indice": 70,
+      "indice": 73,
       "isbn": "070048592",
       "titulo": "Electricity and Magnetism - Berkeley Physics Course - Volume 2"
     },
     {
-      "indice": 72,
+      "indice": 75,
       "isbn": "070048622",
       "titulo": "Statistical Physics - Berkeley Physics Course - Volume 5"
     },
     {
-      "indice": 76,
+      "indice": 79,
       "isbn": "9788562450365",
       "titulo": "Cálculo Vetorial e Aplicações"
     },
     {
-      "indice": 77,
+      "indice": 80,
       "isbn": "9788588325173",
       "titulo": "Conceitos de Física Quântica - Volume 1"
     },
     {
-      "indice": 78,
+      "indice": 81,
       "isbn": "9788588325593",
       "titulo": "Conceitos de Física Quântica - Volume 2"
     },
     {
-      "indice": 82,
+      "indice": 85,
       "isbn": "978691083169",
       "titulo": "Quantum Theory and Measurement"
     },
     {
-      "indice": 86,
+      "indice": 89,
       "isbn": "9788123908410",
       "titulo": "Introduction to physiological psychology"
     },
     {
-      "indice": 87,
+      "indice": 90,
       "isbn": "9788536311197",
       "titulo": "Neuropsicologia. Teoria e Prática"
     },
     {
-      "indice": 91,
+      "indice": 94,
       "isbn": "9788571647329",
       "titulo": "As frutas de Jorge Amado, ou, O livro de delícias de Fadul Abdala"
     },
     {
-      "indice": 93,
+      "indice": 96,
       "isbn": "9782090337068",
       "titulo": "Grammaire expliquée du français"
     },
     {
-      "indice": 98,
+      "indice": 101,
       "isbn": "9788502135055",
       "titulo": "Manual de economia"
     },
     {
-      "indice": 100,
+      "indice": 103,
       "isbn": "8501156027",
       "titulo": "A Caça ao Outubro Vermelho"
     },
     {
-      "indice": 101,
+      "indice": 104,
       "isbn": "9788535946055",
       "titulo": "Grande sertão: veredas (Edição especial 70 anos)"
     },
     {
-      "indice": 102,
+      "indice": 105,
       "isbn": "9788551015889",
       "titulo": "O livreiro de Gaza"
     },
     {
-      "indice": 103,
+      "indice": 106,
       "isbn": "9788535940138",
       "titulo": "Meridiana"
     },
     {
-      "indice": 104,
+      "indice": 107,
       "isbn": "9786555112153",
       "titulo": "Trapaça no Harlem"
     },
     {
-      "indice": 105,
+      "indice": 108,
       "isbn": "9786555116557",
       "titulo": "As regras da trapaça"
     },
     {
-      "indice": 108,
+      "indice": 111,
       "isbn": "9789974719385",
       "titulo": "Poemas y dibujos frugálicos"
     },
     {
-      "indice": 109,
+      "indice": 112,
       "isbn": "9789870801559",
       "titulo": "Veganismo: Práctica de Justicia e Igualdad"
     },
     {
-      "indice": 114,
+      "indice": 117,
       "isbn": "9788599296616",
       "titulo": "Praticamente inofensiva"
     },
     {
-      "indice": 117,
+      "indice": 120,
       "isbn": "9788535928518",
       "titulo": "Para Educar Crianças Feministas: Um Manifesto"
     },
     {
-      "indice": 119,
+      "indice": 122,
       "isbn": "859830901X",
       "titulo": "O Controle Ideológico na USP (1964-1978)"
     },
     {
-      "indice": 120,
+      "indice": 123,
       "isbn": "9788566023220",
       "titulo": "A Rainha Ginga"
     },
     {
-      "indice": 121,
+      "indice": 124,
       "isbn": "9788561137388",
       "titulo": "Jockey"
     },
     {
-      "indice": 122,
+      "indice": 125,
       "isbn": "9788556521354",
       "titulo": "Gótico nordestino"
     },
     {
-      "indice": 123,
+      "indice": 126,
       "isbn": "8536306688",
       "titulo": "Principios de Quimica"
     },
     {
-      "indice": 124,
+      "indice": 127,
       "isbn": "9788536320663",
       "titulo": "Biologia Molecular da Célula"
     },
     {
-      "indice": 125,
+      "indice": 128,
       "isbn": "9788569536336",
       "titulo": "Negritude"
     },
     {
-      "indice": 129,
+      "indice": 132,
       "isbn": "9788511012869",
       "titulo": "O Que é História da Ciência"
     },
     {
-      "indice": 132,
+      "indice": 135,
       "isbn": "9788575322871",
       "titulo": "Red Rocket 7: A Saga do Rock"
     },
     {
-      "indice": 133,
+      "indice": 136,
       "isbn": "9788578815325",
       "titulo": "Os Segredos da Cachaça: Tudo o que você precisa saber sobre a bebida mais popular do Brasil"
     },
     {
-      "indice": 134,
+      "indice": 137,
       "isbn": "8500104481",
       "titulo": "Memorias de Sargento de Milicias"
     },
     {
-      "indice": 136,
+      "indice": 139,
       "isbn": "9788535926613",
       "titulo": "Flores, Votos e Balas: O Movimento Abolicionista Brasileiro (1868-88)"
     },
     {
-      "indice": 137,
+      "indice": 140,
       "isbn": "9786557851203",
       "titulo": "A Invenção de Nossa América"
     },
     {
-      "indice": 138,
+      "indice": 141,
       "isbn": "9788560156566",
       "titulo": "Política e História"
     },
     {
-      "indice": 139,
+      "indice": 142,
       "isbn": "9788526812321",
       "titulo": "Por Marx"
     },
     {
-      "indice": 140,
+      "indice": 143,
       "isbn": "9788521903048",
       "titulo": "Aparelhos ideológicos de estado"
     },
     {
-      "indice": 144,
+      "indice": 147,
       "isbn": "8501154016",
       "titulo": "Dona Flor e Seus Dois Maridos"
     },
     {
-      "indice": 146,
+      "indice": 149,
       "isbn": "853457859",
       "titulo": "Eurocentrism"
     },
     {
-      "indice": 147,
+      "indice": 150,
       "isbn": "9788501090287",
       "titulo": "Araguaia: Histórias de Amor e de Guerra"
     },
     {
-      "indice": 148,
+      "indice": 151,
       "isbn": "9788535929379",
       "titulo": "Mais de uma luz: Fanatismo, fé e convivência no século XXI"
     },
     {
-      "indice": 149,
+      "indice": 152,
       "isbn": "9788535925074",
       "titulo": "Judas"
     },
     {
-      "indice": 150,
+      "indice": 153,
       "isbn": "8586435988",
       "titulo": "Para Compreender a Ciência: Uma Perspectiva Histórica"
     },
     {
-      "indice": 151,
+      "indice": 154,
       "isbn": "9788535920697",
       "titulo": "Sentimento do Mundo"
     },
     {
-      "indice": 154,
+      "indice": 157,
       "isbn": "9788520934234",
       "titulo": "Macunaíma"
     },
     {
-      "indice": 155,
+      "indice": 158,
       "isbn": "9788520934234",
       "titulo": "Poesias Completas : Volume 1"
     },
     {
-      "indice": 156,
+      "indice": 159,
       "isbn": "9788520934241",
       "titulo": "Poesias Completas : Volume 2"
     },
     {
-      "indice": 159,
+      "indice": 162,
       "isbn": "9788579621185",
       "titulo": "Sôbolos Rios Que Vão"
     },
     {
-      "indice": 161,
+      "indice": 164,
       "isbn": "9788585934439",
       "titulo": "Os sentidos do trabalho: ensaio sobre a afirmação e a negação do trabalho"
     },
     {
-      "indice": 162,
+      "indice": 165,
       "isbn": "9788575591369",
       "titulo": "Infoproletários"
     },
     {
-      "indice": 163,
+      "indice": 166,
       "isbn": "9789974831315",
       "titulo": "Injuria"
     },
     {
-      "indice": 165,
+      "indice": 168,
       "isbn": "9788429150155",
       "titulo": "Calculo II"
     },
     {
-      "indice": 167,
+      "indice": 170,
       "isbn": "9788575090954",
       "titulo": "Conspiraçoes"
     },
     {
-      "indice": 169,
+      "indice": 172,
       "isbn": "9788565042222",
       "titulo": "Poética e Tópicos I, II, III e IV"
     },
     {
-      "indice": 170,
+      "indice": 173,
       "isbn": "8575566016",
       "titulo": "A Política"
     },
     {
-      "indice": 171,
+      "indice": 174,
       "isbn": "9788574782096",
       "titulo": "O uso Político das Forças Armadas e Outras Questões Militares"
     },
     {
-      "indice": 173,
+      "indice": 176,
       "isbn": "8571233004",
       "titulo": "111 Questoes Sobre a Terra e o Espaço"
     },
     {
-      "indice": 174,
+      "indice": 177,
       "isbn": "9788561706357",
       "titulo": "Eu, Robô"
     },
     {
-      "indice": 178,
+      "indice": 181,
       "isbn": "9788575290231",
       "titulo": "Antologia poética"
     },
     {
-      "indice": 179,
+      "indice": 182,
       "isbn": "8500210338",
       "titulo": "Contos Sagrados"
     },
     {
-      "indice": 181,
+      "indice": 184,
       "isbn": "8508040814",
       "titulo": "Dom Casmurro"
     },
     {
-      "indice": 183,
+      "indice": 186,
       "isbn": "8508028474",
       "titulo": "O Alienista"
     },
     {
-      "indice": 184,
+      "indice": 187,
       "isbn": "9788563560520",
       "titulo": "Quincas Borba"
     },
     {
-      "indice": 186,
+      "indice": 189,
       "isbn": "9788521001065",
       "titulo": "Machado de Assis: Obra Completa"
     },
     {
-      "indice": 187,
+      "indice": 190,
       "isbn": "9789879419649",
       "titulo": "Argumentos y Teorias"
     },
     {
-      "indice": 189,
+      "indice": 192,
       "isbn": "9788574803821",
       "titulo": "O Intelecto em Ibn Sīnā (Avicena)"
     },
     {
-      "indice": 190,
+      "indice": 193,
       "isbn": "8571649294",
       "titulo": "Timbuktu"
     },
     {
-      "indice": 193,
+      "indice": 196,
       "isbn": "9788508040766",
       "titulo": "Casa de Pensão"
     },
     {
-      "indice": 196,
+      "indice": 199,
       "isbn": "8573164786",
       "titulo": "O Porco Filosofo"
     },
     {
-      "indice": 199,
+      "indice": 202,
       "isbn": "9788763560339",
       "titulo": "Ilusões Perdidas"
     },
     {
-      "indice": 200,
+      "indice": 203,
       "isbn": "9788599896327",
       "titulo": "Libertinagem / Estrela da Manhã"
     },
     {
-      "indice": 203,
+      "indice": 206,
       "isbn": "9788591965269",
       "titulo": "Rota 66, a história da polícia que mata"
     },
     {
-      "indice": 206,
+      "indice": 209,
       "isbn": "850804318X",
       "titulo": "Triste Fim de Policarpo Quaresma"
     },
     {
-      "indice": 207,
+      "indice": 210,
       "isbn": "8572324283",
       "titulo": "Clara dos anjos"
     },
     {
-      "indice": 209,
+      "indice": 212,
       "isbn": "9788577155965",
       "titulo": "Lugar de Negro, Lugar de Branco? Esboço para uma crítica à metafísica racial"
     },
     {
-      "indice": 210,
+      "indice": 213,
       "isbn": "9786587311234",
       "titulo": "Hegel e o Sentido do Politico"
     },
     {
-      "indice": 211,
+      "indice": 214,
       "isbn": "9786557174142",
       "titulo": "O Que É Identitarismo?"
     },
     {
-      "indice": 212,
+      "indice": 215,
       "isbn": "9788501104342",
       "titulo": "Mal-entendido em Moscou"
     },
     {
-      "indice": 213,
+      "indice": 216,
       "isbn": "9788467497366",
       "titulo": "Rimas y Leyendas"
     },
     {
-      "indice": 215,
+      "indice": 218,
       "isbn": "9788501077615",
       "titulo": "A rosa de Stalingrado"
     },
     {
-      "indice": 216,
+      "indice": 219,
       "isbn": "9788420650869",
       "titulo": "Antologia Poetica"
     },
     {
-      "indice": 220,
+      "indice": 223,
       "isbn": "9788527310048",
       "titulo": "O Livro do Jazz: De Nova Orleans ao Século XXI"
     },
     {
-      "indice": 221,
+      "indice": 224,
       "isbn": "8570072872",
       "titulo": "Confissões"
     },
     {
-      "indice": 226,
+      "indice": 229,
       "isbn": "9788535920604",
       "titulo": "HHhH"
     },
     {
-      "indice": 227,
+      "indice": 230,
       "isbn": "9788565339155",
       "titulo": "A Cozinha Venenosa"
     },
     {
-      "indice": 232,
+      "indice": 235,
       "isbn": "9788539602452",
       "titulo": "Medo do Conhecimento: contra o relativismo e o construtivismo"
     },
     {
-      "indice": 233,
+      "indice": 236,
       "isbn": "9788535936940",
       "titulo": "Eva: Como o corpo feminino conduziu 200 milhões de anos de evolução humana"
     },
     {
-      "indice": 234,
+      "indice": 237,
       "isbn": "9788575593417",
       "titulo": "CIdades Rebeldes"
     },
     {
-      "indice": 236,
+      "indice": 239,
       "isbn": "9789500734493",
       "titulo": "Obras Completas 1"
     },
     {
-      "indice": 237,
+      "indice": 240,
       "isbn": "9789500734509",
       "titulo": "Obras Completas 2"
     },
     {
-      "indice": 238,
+      "indice": 241,
       "isbn": "9789500734516",
       "titulo": "Obras Completas 3"
     },
     {
-      "indice": 239,
+      "indice": 242,
       "isbn": "9789500734523",
       "titulo": "Obras Completas 4"
     },
     {
-      "indice": 241,
+      "indice": 244,
       "isbn": "9786555895858",
       "titulo": "Imagens da ideologia punitiva: “Nova Direita” e hegemonia político-criminal"
     },
     {
-      "indice": 243,
+      "indice": 246,
       "isbn": "9788527302241",
       "titulo": "Problemas de Fisica Moderna"
     },
     {
-      "indice": 245,
+      "indice": 248,
       "isbn": "9788466368537",
       "titulo": "Las Consolaciones de la Filosofia"
     },
     {
-      "indice": 247,
+      "indice": 250,
       "isbn": "8521200234",
       "titulo": "História da Matematica"
     },
     {
-      "indice": 248,
+      "indice": 251,
       "isbn": "9781300033560",
       "titulo": "The New New Journalism: Conversations with America's Best Nonfiction Writers on Their Craft"
     },
     {
-      "indice": 251,
+      "indice": 254,
       "isbn": "8585972726",
       "titulo": "Amor de Perdiçao"
     },
     {
-      "indice": 253,
+      "indice": 256,
       "isbn": "9788516069513",
       "titulo": "A morena da estação"
     },
     {
-      "indice": 255,
+      "indice": 258,
       "isbn": "9788569536475",
       "titulo": "Antifa: O Manual Antifascista"
     },
     {
-      "indice": 256,
+      "indice": 259,
       "isbn": "8574195820",
       "titulo": "Princípios de Harmonia Funcional"
     },
     {
-      "indice": 258,
+      "indice": 261,
       "isbn": "9788525907247",
       "titulo": "Breve História de Quase Tudo"
     },
     {
-      "indice": 259,
+      "indice": 262,
       "isbn": "9788535914115",
       "titulo": "Raízes do Brasil: Edição Crítica"
     },
     {
-      "indice": 260,
+      "indice": 263,
       "isbn": "8574021946",
       "titulo": "Visão do Paraíso: Os motivos edênicos no descobrimento e colonização do Brasi"
     },
     {
-      "indice": 261,
+      "indice": 264,
       "isbn": "9788535927610",
       "titulo": "Budapeste"
     },
     {
-      "indice": 262,
+      "indice": 265,
       "isbn": "9788535904178",
       "titulo": "Leite Derramado"
     },
     {
-      "indice": 263,
+      "indice": 266,
       "isbn": "5888002313",
       "titulo": "Problemas secionados de Fisica Elementar"
     },
     {
-      "indice": 264,
+      "indice": 267,
       "isbn": "9788579392910",
       "titulo": "Marxismo sociológico: quatro países, quatro décadas, quatro grandes transformações e uma tradição crítica"
     },
     {
-      "indice": 265,
+      "indice": 268,
       "isbn": "226080374",
       "titulo": "Marxist Inquiries: Studies of Labor, Class, and States"
     },
     {
-      "indice": 266,
+      "indice": 269,
       "isbn": "9789974951617",
       "titulo": "El Desfile Salvaje"
     },
     {
-      "indice": 268,
+      "indice": 271,
       "isbn": "8573512350",
       "titulo": "Marvels: Edição de 10º Aniversário"
     },
     {
-      "indice": 270,
+      "indice": 273,
       "isbn": "9788556080264",
       "titulo": "História da riqueza no Brasil: Cinco séculos de pessoas, costumes e governos"
     },
     {
-      "indice": 271,
+      "indice": 274,
       "isbn": "9788536300924",
       "titulo": "Bioestatística: Princípios e aplicações"
     },
     {
-      "indice": 272,
+      "indice": 275,
       "isbn": "978835916997",
       "titulo": "Um General na Biblioteca"
     },
     {
-      "indice": 273,
+      "indice": 276,
       "isbn": "8571641994",
       "titulo": "O Barão nas Árvores"
     },
     {
-      "indice": 274,
+      "indice": 277,
       "isbn": "8528004104",
       "titulo": "Carta Ao Rei Dom Manuel"
     },
     {
-      "indice": 275,
+      "indice": 278,
       "isbn": "9788525417510",
       "titulo": "Os Lusíadas"
     },
     {
-      "indice": 276,
+      "indice": 279,
       "isbn": "9505571550",
       "titulo": "El Héroe de las Mil Caras: Psicoánalisis del Mito"
     },
     {
-      "indice": 277,
+      "indice": 280,
       "isbn": "9788581815954",
       "titulo": "Futebol Objeto das Ciências Humanas"
     },
     {
-      "indice": 279,
+      "indice": 282,
       "isbn": "9788577991181",
       "titulo": "A Peste"
     },
     {
-      "indice": 280,
+      "indice": 283,
       "isbn": "8533615000",
       "titulo": "História Universal da Música: Volume 1"
     },
     {
-      "indice": 281,
+      "indice": 284,
       "isbn": "8533615019",
       "titulo": "História Universal da Música: Volume 2"
     },
     {
-      "indice": 282,
+      "indice": 285,
       "isbn": "8574021946",
       "titulo": "Literatura e sociedade: estudos de teoria e história literária"
     },
     {
-      "indice": 283,
+      "indice": 286,
       "isbn": "9788561260071",
       "titulo": "Função e desenho na biologia contemporânea"
     },
     {
-      "indice": 285,
+      "indice": 288,
       "isbn": "9788535924626",
       "titulo": "Bonecas Russas"
     },
     {
-      "indice": 287,
+      "indice": 290,
       "isbn": "9788578813055",
       "titulo": "50 doces veganos"
     },
     {
-      "indice": 288,
+      "indice": 291,
       "isbn": "9788578814175",
       "titulo": "50 marmitas veganas"
     },
     {
-      "indice": 289,
+      "indice": 292,
       "isbn": "9788539003068",
       "titulo": "Minha Fama de Mau"
     },
     {
-      "indice": 291,
+      "indice": 294,
       "isbn": "9788569536413",
       "titulo": "Drogas: a história do proibicionismo"
     },
     {
-      "indice": 292,
+      "indice": 295,
       "isbn": "9788533917460",
       "titulo": "Pensamento Crítico: O Poder da Lógica e da Argumentação"
     },
     {
-      "indice": 294,
+      "indice": 297,
       "isbn": "9788576572569",
       "titulo": "Eu Estou Vivo e Vocês Estão Mortos: A vida de Philip K. Dick"
     },
     {
-      "indice": 295,
+      "indice": 298,
       "isbn": "9788556520401",
       "titulo": "Limonov"
     },
     {
-      "indice": 296,
+      "indice": 299,
       "isbn": "9781840220742",
       "titulo": "The Complete Illustrated"
     },
     {
-      "indice": 298,
+      "indice": 301,
       "isbn": "9788589052177",
       "titulo": "Guia do Mercado de Capitais"
     },
     {
-      "indice": 300,
+      "indice": 303,
       "isbn": "9788420638379",
       "titulo": "Historias de amor"
     },
     {
-      "indice": 301,
+      "indice": 304,
       "isbn": "9788526010789",
       "titulo": "Prelúdio da Cachaça"
     },
     {
-      "indice": 302,
+      "indice": 305,
       "isbn": "9788533602717",
       "titulo": "Ensaio Sobre O Homem"
     },
     {
-      "indice": 304,
+      "indice": 307,
       "isbn": "950557102X",
       "titulo": "Una Realidad Aparte / Nuevas Conversasiones con Don Juan"
     },
     {
-      "indice": 305,
+      "indice": 308,
       "isbn": "9788571646643",
       "titulo": "Che Guevara: a vida em vermelho"
     },
     {
-      "indice": 306,
+      "indice": 309,
       "isbn": "9788571644229",
       "titulo": "Saudades Do Seculo XX"
     },
     {
-      "indice": 309,
+      "indice": 312,
       "isbn": "9786557852415",
       "titulo": "Informação, Probabilidade e Mecânica Estatística"
     },
     {
-      "indice": 312,
+      "indice": 315,
       "isbn": "9788571260887",
       "titulo": "O mundo do avesso: Verdade e política na era digital"
     },
     {
-      "indice": 313,
+      "indice": 316,
       "isbn": "9788599296929",
       "titulo": "1001 Invençoes Que Mudaram o Mundo"
     },
     {
-      "indice": 315,
+      "indice": 318,
       "isbn": "9788520009666",
       "titulo": "O Verdadeiro, o Belo e o Bem"
     },
     {
-      "indice": 317,
+      "indice": 320,
       "isbn": "9788563137401",
       "titulo": "História da Revolução Cubana"
     },
     {
-      "indice": 318,
+      "indice": 321,
       "isbn": "978958771399426",
       "titulo": "Linguagem e Mente"
     },
     {
-      "indice": 320,
+      "indice": 323,
       "isbn": "9788578277932",
       "titulo": "Natureza Humana, Justiça vs. Poder: O Debate Entre Chomsky e Foucault"
     },
     {
-      "indice": 324,
+      "indice": 327,
       "isbn": "9507826165",
       "titulo": "El Libro de las Grandes Entrevistas"
     },
     {
-      "indice": 327,
+      "indice": 330,
       "isbn": "9788598078939",
       "titulo": "Pequena Abelha"
     },
     {
-      "indice": 329,
+      "indice": 332,
       "isbn": "9788574806679",
       "titulo": "A Outra Guerra do Fim do Mundo"
     },
     {
-      "indice": 330,
+      "indice": 333,
       "isbn": "9788569536048",
       "titulo": "Dichavando o poder: drogas e autonomia"
     },
     {
-      "indice": 331,
+      "indice": 334,
       "isbn": "9788579800245",
       "titulo": "Jogos Vorazes"
     },
     {
-      "indice": 332,
+      "indice": 335,
       "isbn": "9788579800641",
       "titulo": "Em Chamas"
     },
     {
-      "indice": 335,
+      "indice": 338,
       "isbn": "9788584440634",
       "titulo": "Gênero: Uma perspectiva global"
     },
     {
-      "indice": 338,
+      "indice": 341,
       "isbn": "9789870414728",
       "titulo": "Cuentos Completos I"
     },
     {
-      "indice": 339,
+      "indice": 342,
       "isbn": "9789870414735",
       "titulo": "Cuentos Completos II"
     },
     {
-      "indice": 341,
+      "indice": 344,
       "isbn": "9789870435488",
       "titulo": "Histórias de Cronopios y de Famas"
     },
     {
-      "indice": 342,
+      "indice": 345,
       "isbn": "978540502253",
       "titulo": "O Perseguidor"
     },
     {
-      "indice": 343,
+      "indice": 346,
       "isbn": "9788532632869",
       "titulo": "Não Nascemos Prontos!"
     },
     {
-      "indice": 344,
+      "indice": 347,
       "isbn": "9788532632227",
       "titulo": "Não Espere pelo Epitáfio..."
     },
     {
-      "indice": 345,
+      "indice": 348,
       "isbn": "9788532645029",
       "titulo": "Não se Desespere!"
     },
     {
-      "indice": 346,
+      "indice": 349,
       "isbn": "8585373040",
       "titulo": "A palavra poética na América Latina"
     },
     {
-      "indice": 347,
+      "indice": 350,
       "isbn": "9786500336924",
       "titulo": "Alice"
     },
     {
-      "indice": 349,
+      "indice": 352,
       "isbn": "9788536325484",
       "titulo": "Neurociência e Educação: Como o Cérebro Aprende"
     },
     {
-      "indice": 351,
+      "indice": 354,
       "isbn": "9788576163800",
       "titulo": "Blues"
     },
     {
-      "indice": 352,
+      "indice": 355,
       "isbn": "9786559212347",
       "titulo": "Solitária"
     },
     {
-      "indice": 353,
+      "indice": 356,
       "isbn": "9788501926609",
       "titulo": "O crime do Cais do Valongo"
     },
     {
-      "indice": 355,
+      "indice": 358,
       "isbn": "9788595710207",
       "titulo": "Cumbe"
     },
     {
-      "indice": 358,
+      "indice": 361,
       "isbn": "9788535921878",
       "titulo": "Barba Ensopada de Sangue"
     },
     {
-      "indice": 359,
+      "indice": 362,
       "isbn": "850601414X",
       "titulo": "Eram os Deuses Astronautas?"
     },
     {
-      "indice": 360,
+      "indice": 363,
       "isbn": "9788590058922",
       "titulo": "CIdades"
     },
     {
-      "indice": 361,
+      "indice": 364,
       "isbn": "9788571107298",
       "titulo": "Capital Social"
     },
     {
-      "indice": 365,
+      "indice": 368,
       "isbn": "9788575595039",
       "titulo": "Mulheres, Raça e Classe"
     },
     {
-      "indice": 368,
+      "indice": 371,
       "isbn": "9671725823",
       "titulo": "MIles: The Autobiography"
     },
     {
-      "indice": 376,
+      "indice": 379,
       "isbn": "9780753818701",
       "titulo": "The Pirates! in an Adventure with Scientists"
     },
     {
-      "indice": 378,
+      "indice": 381,
       "isbn": "8525042889",
       "titulo": "Quebrando o Encanto: A Religião Como Fenômeno Natural"
     },
     {
-      "indice": 379,
+      "indice": 382,
       "isbn": "9788526008838",
       "titulo": "Cora Coralina"
     },
     {
-      "indice": 380,
+      "indice": 383,
       "isbn": "8513008516",
       "titulo": "Discurso do Método / As Paixões da Alma / Meditações"
     },
     {
-      "indice": 381,
+      "indice": 384,
       "isbn": "9788501074591",
       "titulo": "O Instinto Matemático"
     },
     {
-      "indice": 386,
+      "indice": 389,
       "isbn": "9788576573074",
       "titulo": "Um Reflexo na Escuridão"
     },
     {
-      "indice": 389,
+      "indice": 392,
       "isbn": "9788540507869",
       "titulo": "David Copperfield"
     },
     {
-      "indice": 390,
+      "indice": 393,
       "isbn": "9780198522263",
       "titulo": "Time Series: A Biostatistical Introduction"
     },
     {
-      "indice": 391,
+      "indice": 394,
       "isbn": "9788568302071",
       "titulo": "Descolonizar o Imaginário: Debates Sobre Pós-extrativismo e Alternativa ao Desenvolvimento"
     },
     {
-      "indice": 392,
+      "indice": 395,
       "isbn": "9788599296264",
       "titulo": "1001 Movies You Must See Before You Die"
     },
     {
-      "indice": 393,
+      "indice": 396,
       "isbn": "9788542801156",
       "titulo": "Dezoito de Escorpião"
     },
     {
-      "indice": 394,
+      "indice": 397,
       "isbn": "9788576578628",
       "titulo": "Repetição"
     },
     {
-      "indice": 397,
+      "indice": 400,
       "isbn": "9789504002369",
       "titulo": "Historia contemporánea de América Latina"
     },
     {
-      "indice": 398,
+      "indice": 401,
       "isbn": "9786557851210",
       "titulo": "Uma Nação para o Deserto Argentino"
     },
     {
-      "indice": 400,
+      "indice": 403,
       "isbn": "9786587036274",
       "titulo": "Dom Quixote Ilustrado"
     },
     {
-      "indice": 401,
+      "indice": 404,
       "isbn": "9871187432",
       "titulo": "Un Hombre Ridiculo y otros cuentos"
     },
     {
-      "indice": 402,
+      "indice": 405,
       "isbn": "9871187483",
       "titulo": "La Mansa / Discurso Sobre Pushkin"
     },
     {
-      "indice": 403,
+      "indice": 406,
       "isbn": "8448717988",
       "titulo": "Crimen y Castigo"
     },
     {
-      "indice": 405,
+      "indice": 408,
       "isbn": "9875460222",
       "titulo": "El Jugador"
     },
     {
-      "indice": 408,
+      "indice": 411,
       "isbn": "9788562605956",
       "titulo": "Crime e Castigo: Volume I"
     },
     {
-      "indice": 409,
+      "indice": 412,
       "isbn": "9781853261756",
       "titulo": "Crime e Castigo: Volume II"
     },
     {
-      "indice": 410,
+      "indice": 413,
       "isbn": "9788571262087",
       "titulo": "Crime e Castigo"
     },
     {
-      "indice": 412,
+      "indice": 415,
       "isbn": "9788562605970",
       "titulo": "The Karamazov Brothers"
     },
     {
-      "indice": 413,
+      "indice": 416,
       "isbn": "9788569536116",
       "titulo": "A Era do Capital Improdutivo: A nova arquitetura do poder"
     },
     {
-      "indice": 415,
+      "indice": 418,
       "isbn": "9788573261974",
       "titulo": "Tio Petros e a Conjectura de Goldbach"
     },
     {
-      "indice": 416,
+      "indice": 419,
       "isbn": "9788578272784",
       "titulo": "Logicomix: Uma Jornada Épica em Busca da Verdade"
     },
     {
-      "indice": 419,
+      "indice": 422,
       "isbn": "9871150318",
       "titulo": "El Suicidio"
     },
     {
-      "indice": 430,
+      "indice": 433,
       "isbn": "9788535918236",
       "titulo": "O Jantar Fatal e Outros Mistérios Médicos"
     },
     {
-      "indice": 431,
+      "indice": 434,
       "isbn": "9788535924787",
       "titulo": "O Círculo"
     },
     {
-      "indice": 432,
+      "indice": 435,
       "isbn": "9789871210206",
       "titulo": "Mi Visión del Mundo"
     },
     {
-      "indice": 436,
+      "indice": 439,
       "isbn": "9788575596821",
       "titulo": "A Origem da Família, da Propriedade Privada e do Estado"
     },
     {
-      "indice": 437,
+      "indice": 440,
       "isbn": "8574650013",
       "titulo": "Caminho"
     },
     {
-      "indice": 438,
+      "indice": 441,
       "isbn": "8532504442",
       "titulo": "Mulheres Que Correm Com os Lobos"
     },
     {
-      "indice": 440,
+      "indice": 443,
       "isbn": "9786586492205",
       "titulo": "Pele negra, máscaras brancas"
     },
     {
-      "indice": 441,
+      "indice": 444,
       "isbn": "9788539502483",
       "titulo": "Uma Breve História da Ciência"
     },
     {
-      "indice": 445,
+      "indice": 448,
       "isbn": "9788593115035",
       "titulo": "Calibã e a Bruxa: Muclheres, Corpo e Acumulação Primitiva"
     },
     {
-      "indice": 446,
+      "indice": 449,
       "isbn": "9788577432035",
       "titulo": "Marx, Engels, Lenin – a história em processo"
     },
     {
-      "indice": 447,
+      "indice": 450,
       "isbn": "9786588470350",
       "titulo": "A integração do negro na sociedade de classes"
     },
     {
-      "indice": 448,
+      "indice": 451,
       "isbn": "9788525417466",
       "titulo": "Kaos"
     },
     {
-      "indice": 452,
+      "indice": 455,
       "isbn": "9786555480184",
       "titulo": "Manifesto Comunista"
     },
     {
-      "indice": 453,
+      "indice": 456,
       "isbn": "9786555481006",
       "titulo": "O 18 de brumário de luís Bonaparte"
     },
     {
-      "indice": 454,
+      "indice": 457,
       "isbn": "9788521216269",
       "titulo": "Por Que o Café Esfria Tão Rápido?"
     },
     {
-      "indice": 455,
+      "indice": 458,
       "isbn": "9788571830349",
       "titulo": "Ciúme: O Lado Amargo do Amor"
     },
     {
-      "indice": 456,
+      "indice": 459,
       "isbn": "9788564783683",
       "titulo": "Historia e Filosofia da Neurociencia"
     },
     {
-      "indice": 457,
+      "indice": 460,
       "isbn": "9788573029901",
       "titulo": "No Bunker de Hitler: Os Últimos Dias do Terceiro Reich"
     },
     {
-      "indice": 458,
+      "indice": 461,
       "isbn": "393316041",
       "titulo": "Surely You're Joking, Mr. Feynman"
     },
     {
-      "indice": 460,
+      "indice": 463,
       "isbn": "9788577802593",
       "titulo": "Dicas de Física"
     },
     {
-      "indice": 461,
+      "indice": 464,
       "isbn": "9788577802593",
       "titulo": "Lições de Física: Volume I"
     },
     {
-      "indice": 462,
+      "indice": 465,
       "isbn": "9788577802593",
       "titulo": "Lições de Física: Volume II"
     },
     {
-      "indice": 463,
+      "indice": 466,
       "isbn": "9788577802593",
       "titulo": "Lições de Física: Volume III"
     },
     {
-      "indice": 464,
+      "indice": 467,
       "isbn": "9788524402821",
       "titulo": "Equações Diferenciais Aplicadas"
     },
     {
-      "indice": 465,
+      "indice": 468,
       "isbn": "9788587070081",
       "titulo": "Raízes Africanas"
     },
     {
-      "indice": 467,
+      "indice": 470,
       "isbn": "671204971",
       "titulo": "Time and Again"
     },
     {
-      "indice": 468,
+      "indice": 471,
       "isbn": "9788508029853",
       "titulo": "Linguagem e Ideologia"
     },
     {
-      "indice": 469,
+      "indice": 472,
       "isbn": "9788571399051",
       "titulo": "História da Escrita"
     },
     {
-      "indice": 470,
+      "indice": 473,
       "isbn": "9788579710001",
       "titulo": "Madame Bovary"
     },
     {
-      "indice": 471,
+      "indice": 474,
       "isbn": "9788520009253",
       "titulo": "Miragem de Paz: Israel e Palestina - Processos e Retrocessos"
     },
     {
-      "indice": 473,
+      "indice": 476,
       "isbn": "9788581300993",
       "titulo": "O Arlequim da Paulicéia"
     },
     {
-      "indice": 474,
+      "indice": 477,
       "isbn": "8571641145",
       "titulo": "A Grande Arte"
     },
     {
-      "indice": 479,
+      "indice": 482,
       "isbn": "9788568493069",
       "titulo": "Historia da Maconha no Brasil"
     },
     {
-      "indice": 480,
+      "indice": 483,
       "isbn": "9786550941598",
       "titulo": "A Loteria do Nascimento: Filha do porteiro termina universidade, mas não alcança filho do rico"
     },
     {
-      "indice": 483,
+      "indice": 486,
       "isbn": "9788535929584",
       "titulo": "Dando trado à bola"
     },
     {
-      "indice": 484,
+      "indice": 487,
       "isbn": "978853403279",
       "titulo": "Principios de Eletrodinâmica Clássica"
     },
     {
-      "indice": 488,
+      "indice": 491,
       "isbn": "9786599597640",
       "titulo": "Imperialismo: Uma introdução econômica"
     },
     {
-      "indice": 489,
+      "indice": 492,
       "isbn": "9786587233949",
       "titulo": "Economia para transformação social: pequeno manual para mudar o mundo"
     },
     {
-      "indice": 490,
+      "indice": 493,
       "isbn": "8574022004",
       "titulo": "Formação Econômica do Brasil"
     },
     {
-      "indice": 492,
+      "indice": 495,
       "isbn": "9788535903706",
       "titulo": "A Biblioteca Mágica de Bibbi Bokkens"
     },
     {
-      "indice": 493,
+      "indice": 496,
       "isbn": "8535906983",
       "titulo": "O Livro das Religiões"
     },
     {
-      "indice": 495,
+      "indice": 498,
       "isbn": "9788576164913",
       "titulo": "Deuses Americanos"
     },
     {
-      "indice": 497,
+      "indice": 500,
       "isbn": "9508950943",
       "titulo": "Las Venas Abiertas de America Latina"
     },
     {
-      "indice": 498,
+      "indice": 501,
       "isbn": "9788573264708",
       "titulo": "Diálogo sobre os dois máximos sistemas do mundo ptolomaico e copernicano"
     },
     {
-      "indice": 500,
+      "indice": 503,
       "isbn": "9788573589283",
       "titulo": "O Time do Meu Coração"
     },
     {
-      "indice": 502,
+      "indice": 505,
       "isbn": "9788535904437",
       "titulo": "Perseguido"
     },
     {
-      "indice": 503,
+      "indice": 506,
       "isbn": "8500906847",
       "titulo": "Viagens na Minha Terra"
     },
     {
-      "indice": 504,
+      "indice": 507,
       "isbn": "9788580573978",
       "titulo": "As Ilusões Armadas: 1. A Ditadura Envergonhada"
     },
     {
-      "indice": 505,
+      "indice": 508,
       "isbn": "9788580574081",
       "titulo": "As Ilusões Armadas: 2. A Ditadura Escancarada"
     },
     {
-      "indice": 508,
+      "indice": 511,
       "isbn": "8571645094",
       "titulo": "A Estrada do Futuro"
     },
     {
-      "indice": 509,
+      "indice": 512,
       "isbn": "9788535927429",
       "titulo": "Trópicos Utópicos"
     },
     {
-      "indice": 511,
+      "indice": 514,
       "isbn": "9788576570493",
       "titulo": "Neuromancer"
     },
     {
-      "indice": 515,
+      "indice": 518,
       "isbn": "8535904646",
       "titulo": "Isaac Newton: Uma Biografia"
     },
     {
-      "indice": 519,
+      "indice": 522,
       "isbn": "9788573262919",
       "titulo": "Fausto: Uma Tragédia Primeira Parte"
     },
     {
-      "indice": 520,
+      "indice": 523,
       "isbn": "9788573263732",
       "titulo": "Fausto: Uma Tragédia Segunda Parte"
     },
     {
-      "indice": 521,
+      "indice": 524,
       "isbn": "9788579710087",
       "titulo": "Os Sofrimentos do Jovem Werther"
     },
     {
-      "indice": 523,
+      "indice": 526,
       "isbn": "8573020806",
       "titulo": "Inteligência Emocional"
     },
     {
-      "indice": 528,
+      "indice": 531,
       "isbn": "9788576432111",
       "titulo": "Combate nas trevas"
     },
     {
-      "indice": 529,
+      "indice": 532,
       "isbn": "9788578277635",
       "titulo": "A Falsa Medida do Homem"
     },
     {
-      "indice": 530,
+      "indice": 533,
       "isbn": "8572720774",
       "titulo": "Arquivo X: Duendes"
     },
     {
-      "indice": 531,
+      "indice": 534,
       "isbn": "978853520802",
       "titulo": "A Realidade Oculta: Universos Paralelos e as Leis Profundas do Universo"
     },
     {
-      "indice": 532,
+      "indice": 535,
       "isbn": "9788525065698",
       "titulo": "O Cerne da Questão"
     },
     {
-      "indice": 533,
+      "indice": 536,
       "isbn": "9780140185003",
       "titulo": "The Quiet American"
     },
     {
-      "indice": 535,
+      "indice": 538,
       "isbn": "9788535910346",
       "titulo": "Ver: Amor"
     },
     {
-      "indice": 536,
+      "indice": 539,
       "isbn": "9789726623823",
       "titulo": "Historia da Musica Ocidental"
     },
     {
-      "indice": 539,
+      "indice": 542,
       "isbn": "9788467497373",
       "titulo": "Don Segundo Sombra"
     },
     {
-      "indice": 540,
+      "indice": 543,
       "isbn": "9788503011617",
       "titulo": "Crime na Flora"
     },
     {
-      "indice": 541,
+      "indice": 544,
       "isbn": "9788595710511",
       "titulo": "Armadilhas da Identidade"
     },
     {
-      "indice": 543,
+      "indice": 546,
       "isbn": "9788525434616",
       "titulo": "Sapiens: Uma breve história da humanidade"
     },
     {
-      "indice": 545,
+      "indice": 548,
       "isbn": "9788535923292",
       "titulo": "A Paisagem Moral"
     },
     {
-      "indice": 548,
+      "indice": 551,
       "isbn": "9788575593226",
       "titulo": "Para Entender o Capital Livro I"
     },
     {
-      "indice": 550,
+      "indice": 553,
       "isbn": "9788575593585",
       "titulo": "Os Limites do Capital"
     },
     {
-      "indice": 553,
+      "indice": 556,
       "isbn": "9788498920956",
       "titulo": "Dios Creó los Números"
     },
     {
-      "indice": 556,
+      "indice": 559,
       "isbn": "9780762434343",
       "titulo": "The Dreams That Stuff is Made Off"
     },
     {
-      "indice": 557,
+      "indice": 560,
       "isbn": "9789871786183",
       "titulo": "La Naturaleza del Espacio y el Tiempo"
     },
     {
-      "indice": 559,
+      "indice": 562,
       "isbn": "9789505577659",
       "titulo": "El Ser y el Tiempo"
     },
     {
-      "indice": 560,
+      "indice": 563,
       "isbn": "9788498006117",
       "titulo": "Dune"
     },
     {
-      "indice": 561,
+      "indice": 564,
       "isbn": "9788467497229",
       "titulo": "Martín Fierro"
     },
     {
-      "indice": 563,
+      "indice": 566,
       "isbn": "9872074828",
       "titulo": "Siddharta"
     },
     {
-      "indice": 571,
+      "indice": 574,
       "isbn": "9788520926109",
       "titulo": "Hitch-22"
     },
     {
-      "indice": 572,
+      "indice": 575,
       "isbn": "9788577530267",
       "titulo": "História Social do Jazz"
     },
     {
-      "indice": 573,
+      "indice": 576,
       "isbn": "9788677531",
       "titulo": "A Era das Revoluções"
     },
     {
-      "indice": 574,
+      "indice": 577,
       "isbn": "9788677531011",
       "titulo": "A Era do Capital"
     },
     {
-      "indice": 575,
+      "indice": 578,
       "isbn": "9788677531004",
       "titulo": "A Era dos Impérios"
     },
     {
-      "indice": 577,
+      "indice": 580,
       "isbn": "9788535929836",
       "titulo": "Viva la Revolución: A era das utopias na América Latina"
     },
     {
-      "indice": 585,
+      "indice": 588,
       "isbn": "9780242025773",
       "titulo": "A Long Way Down"
     },
     {
-      "indice": 588,
+      "indice": 591,
       "isbn": "9788571399013",
       "titulo": "Tratato da Natureza Humana"
     },
     {
-      "indice": 589,
+      "indice": 592,
       "isbn": "857056046X",
       "titulo": "Fundamentos de Matematica Elementar 7"
     },
     {
-      "indice": 594,
+      "indice": 597,
       "isbn": "9788535704624",
       "titulo": "Fundamentos de Matematica Elementar 11"
     },
     {
-      "indice": 596,
+      "indice": 599,
       "isbn": "9788535705478",
       "titulo": "Fundamentos de Matematica Elementar 8"
     },
     {
-      "indice": 601,
+      "indice": 604,
       "isbn": "9788535926422",
       "titulo": "Benjamin Franklin: Uma vida americana"
     },
     {
-      "indice": 602,
+      "indice": 605,
       "isbn": "9786557850046",
       "titulo": "Biofísica: Introdução a uma Ciência Interdisciplinar"
     },
     {
-      "indice": 603,
+      "indice": 606,
       "isbn": "9788585934484",
       "titulo": "Os jacobinos negros: toussaint l'ouverture e a revolução de são domingos"
     },
     {
-      "indice": 605,
+      "indice": 608,
       "isbn": "9788599216279",
       "titulo": "O Crime de Tortura e a Justiça Criminal"
     },
     {
-      "indice": 606,
+      "indice": 609,
       "isbn": "9509546771",
       "titulo": "Poetas del Surrealismo"
     },
     {
-      "indice": 607,
+      "indice": 610,
       "isbn": "9788575595008",
       "titulo": "Por que gritamos golpe?"
     },
     {
-      "indice": 608,
+      "indice": 611,
       "isbn": "9788535929966",
       "titulo": "Karl Marx: Grandeza e Ilusão"
     },
     {
-      "indice": 610,
+      "indice": 613,
       "isbn": "9788577993789",
       "titulo": "Dublinenses / Retrato do Artista Quando Jovem"
     },
     {
-      "indice": 611,
+      "indice": 614,
       "isbn": "9788520920909",
       "titulo": "O Homem e os Seus Símbolos"
     },
     {
-      "indice": 612,
+      "indice": 615,
       "isbn": "9788520920909",
       "titulo": ""
     },
     {
-      "indice": 615,
+      "indice": 618,
       "isbn": "8525415650",
       "titulo": "O Processo"
     },
     {
-      "indice": 616,
+      "indice": 619,
       "isbn": "9780141033570",
       "titulo": "Thinking, Fast and Slow"
     },
     {
-      "indice": 618,
+      "indice": 621,
       "isbn": "9788535915433",
       "titulo": "Em Busca da Memória: O Nascimento de uma Nova Ciência da Mente"
     },
     {
-      "indice": 619,
+      "indice": 622,
       "isbn": "8513008559",
       "titulo": "Critica a Razão Pura"
     },
     {
-      "indice": 620,
+      "indice": 623,
       "isbn": "8575566008",
       "titulo": "A Religião Dentro dos Limites da Mera Razão"
     },
     {
-      "indice": 621,
+      "indice": 624,
       "isbn": "9788522104611",
       "titulo": "Psicologia Experimental: Psicologia para Compreender a Pesquisa em Psicologia"
     },
     {
-      "indice": 623,
+      "indice": 626,
       "isbn": "9788575038277",
       "titulo": "Poemas de Konstantinos Kaváfis"
     },
     {
-      "indice": 627,
+      "indice": 630,
       "isbn": "9786587311340",
       "titulo": "Socialismo Traído"
     },
     {
-      "indice": 628,
+      "indice": 631,
       "isbn": "8525413208",
       "titulo": "On The Road"
     },
     {
-      "indice": 630,
+      "indice": 633,
       "isbn": "9788578277871",
       "titulo": "As Neurociências"
     },
     {
-      "indice": 633,
+      "indice": 636,
       "isbn": "9788539005451",
       "titulo": "Carrie, a Estranha"
     },
     {
-      "indice": 636,
+      "indice": 639,
       "isbn": "9788571644328",
       "titulo": "Cem dias entre céu e mar"
     },
     {
-      "indice": 644,
+      "indice": 647,
       "isbn": "9788577431182",
       "titulo": "Introdução ao Fascismo"
     },
     {
-      "indice": 653,
+      "indice": 656,
       "isbn": "8576160692",
       "titulo": "Cavaleiros do Zodíaco: Enciclopédia"
     },
     {
-      "indice": 655,
+      "indice": 658,
       "isbn": "9788561260002",
       "titulo": "Valores e atividade científica 1"
     },
     {
-      "indice": 658,
+      "indice": 661,
       "isbn": "9788501060907",
       "titulo": "A Reportagem: Teoria e Técnica de Entrevista e Pesquisa Jornalística"
     },
     {
-      "indice": 659,
+      "indice": 662,
       "isbn": "9788524400483",
       "titulo": "Análise Real Vol. 1: Funçoes de Uma Variavel"
     },
     {
-      "indice": 660,
+      "indice": 663,
       "isbn": "9788524402210",
       "titulo": "Análise Real Vol. 2: Funçoes de n Variavel"
     },
     {
-      "indice": 661,
+      "indice": 664,
       "isbn": "9788524402692",
       "titulo": "Análise Real Vol. 2: Analise Vetorial"
     },
     {
-      "indice": 662,
+      "indice": 665,
       "isbn": "9788524400896",
       "titulo": "Álgebra Linear"
     },
     {
-      "indice": 663,
+      "indice": 666,
       "isbn": "8590480216",
       "titulo": "Ironia: Frases Soltas Que Deveriam Ser Presas"
     },
     {
-      "indice": 667,
+      "indice": 670,
       "isbn": "446310786",
       "titulo": "To Kill a Mockingbird"
     },
     {
-      "indice": 669,
+      "indice": 672,
       "isbn": "9788535924626",
       "titulo": "Toda Poesia"
     },
     {
-      "indice": 670,
+      "indice": 673,
       "isbn": "9788535924626",
       "titulo": "Vida"
     },
     {
-      "indice": 671,
+      "indice": 674,
       "isbn": "9788588325241",
       "titulo": "Mecânica Analítica"
     },
     {
-      "indice": 674,
+      "indice": 677,
       "isbn": "9788540502154",
       "titulo": "Antropologia Estrutural"
     },
     {
-      "indice": 676,
+      "indice": 679,
       "isbn": "9788532628589",
       "titulo": "As estruturas elementares do parentesco"
     },
     {
-      "indice": 677,
+      "indice": 680,
       "isbn": "9788535927955",
       "titulo": "Música do Universo, A: Ondas Gravitacionais e a Maior Descoberta Científica dos Últimos Cem Anos"
     },
     {
-      "indice": 679,
+      "indice": 682,
       "isbn": "9788574320946",
       "titulo": "A Velocidade da Sombra: nos limites da ciência"
     },
     {
-      "indice": 680,
+      "indice": 683,
       "isbn": "857164327X",
       "titulo": "Por Que Almocei Meu Pai"
     },
     {
-      "indice": 682,
+      "indice": 685,
       "isbn": "23708301",
       "titulo": "Statistical Theory"
     },
     {
-      "indice": 683,
+      "indice": 686,
       "isbn": "9788530807177",
       "titulo": "Repensar os Estados Unidos: Por uma Sociologia do Superpoder"
     },
     {
-      "indice": 684,
+      "indice": 687,
       "isbn": "9788560772247",
       "titulo": "Laços de Familia"
     },
     {
-      "indice": 689,
+      "indice": 692,
       "isbn": "9789870425267",
       "titulo": "La Ciudad y los Perros"
     },
     {
-      "indice": 691,
+      "indice": 694,
       "isbn": "9788576572121",
       "titulo": "O Perfuraneve"
     },
     {
-      "indice": 694,
+      "indice": 697,
       "isbn": "9788531409561",
       "titulo": "Introdução à Mecânica Clássica"
     },
     {
-      "indice": 695,
+      "indice": 698,
       "isbn": "9788530806392",
       "titulo": "Voltaire Historiador"
     },
     {
-      "indice": 696,
+      "indice": 699,
       "isbn": "9788575595466",
       "titulo": "Guerra e Revolução"
     },
     {
-      "indice": 697,
+      "indice": 700,
       "isbn": "9788575596135",
       "titulo": "O Marxismo Ocidental"
     },
     {
-      "indice": 698,
+      "indice": 701,
       "isbn": "978531416606",
       "titulo": "Contornos do (In)visível: Racismo e Estética na Pintura Brasileira (1850-1940)"
     },
     {
-      "indice": 701,
+      "indice": 704,
       "isbn": "743243595",
       "titulo": "A Vanished World: Medieval Spain's Golden Age of Enlightment"
     },
     {
-      "indice": 702,
+      "indice": 705,
       "isbn": "9788501112057",
       "titulo": "A Casa Inventada"
     },
     {
-      "indice": 705,
+      "indice": 708,
       "isbn": "9788577433582",
       "titulo": "Reforma ou revolução?"
     },
     {
-      "indice": 709,
+      "indice": 712,
       "isbn": "9788540506541",
       "titulo": "A Desumanização"
     },
     {
-      "indice": 710,
+      "indice": 713,
       "isbn": "9788635921700",
       "titulo": "Marighella: O Guerrilheiro Que Incendiou o Mundo"
     },
     {
-      "indice": 711,
+      "indice": 714,
       "isbn": "9788573264234",
       "titulo": "O Percevejo"
     },
     {
-      "indice": 712,
+      "indice": 715,
       "isbn": "9788575596029",
       "titulo": "Marx: uma biografia em quadrinhos"
     },
     {
-      "indice": 714,
+      "indice": 717,
       "isbn": "9788594930361",
       "titulo": "Na Hora da Decisão"
     },
     {
-      "indice": 715,
+      "indice": 718,
       "isbn": "8575033786",
       "titulo": "Três Canções de Tom Jobim"
     },
     {
-      "indice": 716,
+      "indice": 719,
       "isbn": "9788576164401",
       "titulo": "Clic 1"
     },
     {
-      "indice": 717,
+      "indice": 720,
       "isbn": "9788576163817",
       "titulo": "Clic 2"
     },
     {
-      "indice": 718,
+      "indice": 721,
       "isbn": "978857613268",
       "titulo": "Clic 4"
     },
     {
-      "indice": 719,
+      "indice": 722,
       "isbn": "9788569536567",
       "titulo": "Revolução Africana: Uma antologia do pensamento marxista"
     },
     {
-      "indice": 720,
+      "indice": 723,
       "isbn": "9786587233192",
       "titulo": "Raça, classe e revolução: A luta pelo poder popular nos Estados Unidos"
     },
     {
-      "indice": 721,
+      "indice": 724,
       "isbn": "9788596536949",
       "titulo": "Pátria socialista ou morte: marxismo latino-americano e caribenho"
     },
     {
-      "indice": 722,
+      "indice": 725,
       "isbn": "9788585338046",
       "titulo": "Sobre A Guerra Prolongada"
     },
     {
-      "indice": 723,
+      "indice": 726,
       "isbn": "9788532641854",
       "titulo": "O Príncipe"
     },
     {
-      "indice": 724,
+      "indice": 727,
       "isbn": "857110798X",
       "titulo": "Filosofia Analítica"
     },
     {
-      "indice": 726,
+      "indice": 729,
       "isbn": "9788535926361",
       "titulo": "Assim Começa o Mal"
     },
     {
-      "indice": 728,
+      "indice": 731,
       "isbn": "9788577433728",
       "titulo": "Reformismo e a contrarrevolução, O – estudos sobre o Chile"
     },
     {
-      "indice": 729,
+      "indice": 732,
       "isbn": "9788531416965",
       "titulo": "Fisica Universitária 1"
     },
     {
-      "indice": 730,
+      "indice": 733,
       "isbn": "9788531417368",
       "titulo": "Fisica Universitária 2"
     },
     {
-      "indice": 734,
+      "indice": 737,
       "isbn": "9788501067135",
       "titulo": "Viver para Contar"
     },
     {
-      "indice": 736,
+      "indice": 739,
       "isbn": "9786074296426",
       "titulo": "Gabriel García Márquez: Una Vida"
     },
     {
-      "indice": 737,
+      "indice": 740,
       "isbn": "8572720812",
       "titulo": "Arquivo X: 1. A Verdade Está Lá Fora"
     },
     {
-      "indice": 738,
+      "indice": 741,
       "isbn": "8586052086",
       "titulo": "Arquivo X: 5. Fraude"
     },
     {
-      "indice": 739,
+      "indice": 742,
       "isbn": "8572720960",
       "titulo": "Arquivo X: 7. Sangue"
     },
     {
-      "indice": 740,
+      "indice": 743,
       "isbn": "8572720995",
       "titulo": "Arquivo X: 9. O Ser do Espaço"
     },
     {
-      "indice": 741,
+      "indice": 744,
       "isbn": "8572721029",
       "titulo": "Arquivo X: 10. Guerra das Baratas"
     },
     {
-      "indice": 745,
+      "indice": 748,
       "isbn": "9788560485444",
       "titulo": "Footanálise: Por que o futebol nos é tão vital?"
     },
     {
-      "indice": 746,
+      "indice": 749,
       "isbn": "8586052019",
       "titulo": "Arquivo X: 2. Quando a Noite Cai"
     },
     {
-      "indice": 747,
+      "indice": 750,
       "isbn": "8586052025",
       "titulo": "Arquivo X: 3. Terrível Simetria"
     },
     {
-      "indice": 755,
+      "indice": 758,
       "isbn": "9788575595107",
       "titulo": "O Capital: Livro III"
     },
     {
-      "indice": 758,
+      "indice": 761,
       "isbn": "9788575591710",
       "titulo": "O 18 de brumário de luís Bonaparte"
     },
     {
-      "indice": 759,
+      "indice": 762,
       "isbn": "9788575593332",
       "titulo": "Crítica da Filosofia do Direito de Hegel"
     },
     {
-      "indice": 760,
+      "indice": 763,
       "isbn": "9788575591901",
       "titulo": "As Lutas de Classes na França"
     },
     {
-      "indice": 761,
+      "indice": 764,
       "isbn": "9788575591444",
       "titulo": "Sobre a Questão Judaica"
     },
     {
-      "indice": 763,
+      "indice": 766,
       "isbn": "9788575595329",
       "titulo": "Os Despossuídos: Debates sobre a lei referente ao furto de madeira"
     },
     {
-      "indice": 765,
+      "indice": 768,
       "isbn": "9788575934231",
       "titulo": "Manifesto Comunista"
     },
     {
-      "indice": 769,
+      "indice": 772,
       "isbn": "9788557171776",
       "titulo": "Crítica do Fascismo"
     },
     {
-      "indice": 770,
+      "indice": 773,
       "isbn": "20934009",
       "titulo": "A History of the Sciences"
     },
     {
-      "indice": 771,
+      "indice": 774,
       "isbn": "97885205879",
       "titulo": "Manual de Limpeza de um Monge Budista"
     },
     {
-      "indice": 777,
+      "indice": 780,
       "isbn": "9788571399631",
       "titulo": "Os anos de chumbo: economia e política internacional no entreguerras"
     },
     {
-      "indice": 778,
+      "indice": 781,
       "isbn": "9789726082545",
       "titulo": "Crtitica da Razão Negra"
     },
     {
-      "indice": 779,
+      "indice": 782,
       "isbn": "9780123869128",
       "titulo": "Mathematical Modeling"
     },
     {
-      "indice": 780,
+      "indice": 783,
       "isbn": "9788520940365",
       "titulo": "Moby Dick"
     },
     {
-      "indice": 782,
+      "indice": 785,
       "isbn": "743225708",
       "titulo": "Bringing Down the House"
     },
     {
-      "indice": 783,
+      "indice": 786,
       "isbn": "8575321617",
       "titulo": "Sin City: A Dama Fatal"
     },
     {
-      "indice": 784,
+      "indice": 787,
       "isbn": "8575322257",
       "titulo": "Os 300 de Esparta"
     },
     {
-      "indice": 785,
+      "indice": 788,
       "isbn": "9872077506",
       "titulo": "El Mundo del Sexo"
     },
     {
-      "indice": 786,
+      "indice": 789,
       "isbn": "450278",
       "titulo": "Eletrônica Vol. 1"
     },
     {
-      "indice": 787,
+      "indice": 790,
       "isbn": "450298",
       "titulo": "Eletrônica Vol. 1"
     },
     {
-      "indice": 788,
+      "indice": 791,
       "isbn": "9788525417466",
       "titulo": "Kaos"
     },
     {
-      "indice": 790,
+      "indice": 793,
       "isbn": "9780307946492",
       "titulo": "Feynman's Rainbow"
     },
     {
-      "indice": 793,
+      "indice": 796,
       "isbn": "9788537809594",
       "titulo": "Subliminar"
     },
     {
-      "indice": 794,
+      "indice": 797,
       "isbn": "9788537817971",
       "titulo": "Elástico: Como o Pensamento Flexível Pode Mudar Nossas Vidas"
     },
     {
-      "indice": 799,
+      "indice": 802,
       "isbn": "8573512997",
       "titulo": "V de Vingança"
     },
     {
-      "indice": 802,
+      "indice": 805,
       "isbn": "9788539002269",
       "titulo": "Pornopopéia"
     },
     {
-      "indice": 803,
+      "indice": 806,
       "isbn": "9788535923070",
       "titulo": "Orfeu da Conceição"
     },
     {
-      "indice": 806,
+      "indice": 809,
       "isbn": "97888531405785",
       "titulo": "Meninos, Poetas & Heróis"
     },
     {
-      "indice": 809,
+      "indice": 812,
       "isbn": "8571393370",
       "titulo": "Introdução à Lógica"
     },
     {
-      "indice": 811,
+      "indice": 814,
       "isbn": "9788575038444",
       "titulo": "Clarice, uma biografia"
     },
     {
-      "indice": 812,
+      "indice": 815,
       "isbn": "9788573029918",
       "titulo": "Noites Tropicais: Solos, Improvisos e Memorias Musicais"
     },
     {
-      "indice": 815,
+      "indice": 818,
       "isbn": "9788569020189",
       "titulo": "A Mulher de Pés Descalços"
     },
     {
-      "indice": 817,
+      "indice": 820,
       "isbn": "9788535928075",
       "titulo": "O Gene: Uma História Íntima"
     },
     {
-      "indice": 818,
+      "indice": 821,
       "isbn": "9788535934724",
       "titulo": "A canção da célula: As descobertas da medicina e o novo humano"
     },
     {
-      "indice": 819,
+      "indice": 822,
       "isbn": "9788556520562",
       "titulo": "Crônica do Pássaro de Corda"
     },
     {
-      "indice": 822,
+      "indice": 825,
       "isbn": "9788579624384",
       "titulo": "Homens Sem Mulheres"
     },
     {
-      "indice": 828,
+      "indice": 831,
       "isbn": "9788556520777",
       "titulo": "O Assassinato do Comendador, vol. 1: O Surgimento da IDEA"
     },
     {
-      "indice": 829,
+      "indice": 832,
       "isbn": "8573743409",
       "titulo": "O Livro dos 5 Aneis"
     },
     {
-      "indice": 831,
+      "indice": 834,
       "isbn": "8574021903",
       "titulo": "O Abolicionismo"
     },
     {
-      "indice": 832,
+      "indice": 835,
       "isbn": "9788535910285",
       "titulo": "Sementes mágicas"
     },
     {
-      "indice": 834,
+      "indice": 837,
       "isbn": "8501062251",
       "titulo": "Uma Mente Brilhante"
     },
     {
-      "indice": 836,
+      "indice": 839,
       "isbn": "9788574480923",
       "titulo": "Dicionário do Nordeste"
     },
     {
-      "indice": 837,
+      "indice": 840,
       "isbn": "8531404177",
       "titulo": "Os Intelectiais e a Invenção do Peronismo: Estudos de antropologia social e cultural"
     },
     {
-      "indice": 838,
+      "indice": 841,
       "isbn": "9788536324180",
       "titulo": "Princípios de Bioquímica de Lehninger"
     },
     {
-      "indice": 840,
+      "indice": 843,
       "isbn": "9788577431823",
       "titulo": "Introdução ao estudo do método de Marx"
     },
     {
-      "indice": 842,
+      "indice": 845,
       "isbn": "9788531406737",
       "titulo": "Princípios Matemáticos de Filosofia Natural: Livro I"
     },
     {
-      "indice": 843,
+      "indice": 846,
       "isbn": "9788531410895",
       "titulo": "Princípios Matemáticos de Filosofia Natural: Livros II e III"
     },
     {
-      "indice": 844,
+      "indice": 847,
       "isbn": "9788542206890",
       "titulo": "Made in Macaíba: a história da criação de uma utopia científico-social no ex-império dos Tapuias"
     },
     {
-      "indice": 846,
+      "indice": 849,
       "isbn": "9789507866753",
       "titulo": "El Anticristo"
     },
     {
-      "indice": 848,
+      "indice": 851,
       "isbn": "9788535911954",
       "titulo": "Ecce Homo: Como Alguém se Torna o que é"
     },
     {
-      "indice": 849,
+      "indice": 852,
       "isbn": "9788535919998",
       "titulo": "Assim Falou Zaratrusta"
     },
     {
-      "indice": 850,
+      "indice": 853,
       "isbn": "9788525416513",
       "titulo": "Henry & June"
     },
     {
-      "indice": 851,
+      "indice": 854,
       "isbn": "8572721096",
       "titulo": "Arquivo X: Os Calusari"
     },
     {
-      "indice": 853,
+      "indice": 856,
       "isbn": "9788531409820",
       "titulo": "A Ditadura Militar Argentina 1976-1983: Do Golpe de Estado à Restauração Democrática"
     },
     {
-      "indice": 863,
+      "indice": 866,
       "isbn": "9788578611484",
       "titulo": "Termodinâmica"
     },
     {
-      "indice": 864,
+      "indice": 867,
       "isbn": "9786557852682",
       "titulo": "Estrutura das Teorias Físicas: Geométricas, Analíticas e Probabilísticas"
     },
     {
-      "indice": 866,
+      "indice": 869,
       "isbn": "9788511011845",
       "titulo": "O Que é Linguistica"
     },
     {
-      "indice": 867,
+      "indice": 870,
       "isbn": "9788585338039",
       "titulo": "Carta No Coturno: A Volta Do Partido Fardado No Brasil"
     },
     {
-      "indice": 869,
+      "indice": 872,
       "isbn": "8525005037",
       "titulo": "A Revolução dos Bichos"
     },
     {
-      "indice": 873,
+      "indice": 876,
       "isbn": "9788535910674",
       "titulo": "A Caixa-Preta"
     },
     {
-      "indice": 874,
+      "indice": 877,
       "isbn": "8520906311",
       "titulo": "Sutil é o Senhor...: A Ciencia e a Vida de Alvert Einstein"
     },
     {
-      "indice": 877,
+      "indice": 880,
       "isbn": "9788544104378",
       "titulo": "Clube da Luta 2"
     },
     {
-      "indice": 878,
+      "indice": 881,
       "isbn": "9789872325930",
       "titulo": "Filosofia de las Ciencias: Temas y Problemas"
     },
     {
-      "indice": 879,
+      "indice": 882,
       "isbn": "9786560080720",
       "titulo": "Brevíssima história do conflito Israel-Palestina"
     },
     {
-      "indice": 882,
+      "indice": 885,
       "isbn": "9788575596869",
       "titulo": "Ideologia e propaganda na educação: a Palestina nos livros didáticos israelenses"
     },
     {
-      "indice": 883,
+      "indice": 886,
       "isbn": "9789896710019",
       "titulo": "O Que Parece É – Salazar, Franco e a propaganda contra a Espanha democrática"
     },
     {
-      "indice": 886,
+      "indice": 889,
       "isbn": "9788534705004",
       "titulo": "O mundo negro: relações raciais e a constituição do movimento negro contemporâneo no Brasil"
     },
     {
-      "indice": 887,
+      "indice": 890,
       "isbn": "9798527302943",
       "titulo": "Avicena: A Viagem da Alma"
     },
     {
-      "indice": 888,
+      "indice": 891,
       "isbn": "9788515003211",
       "titulo": "Problemas Atuais de Bioética"
     },
     {
-      "indice": 890,
+      "indice": 893,
       "isbn": "9788525415158",
       "titulo": "Mensagem"
     },
     {
-      "indice": 891,
+      "indice": 894,
       "isbn": "9788525415322",
       "titulo": "Poemas de Alberto Caeiro"
     },
     {
-      "indice": 892,
+      "indice": 895,
       "isbn": "9788525415424",
       "titulo": "Odes de Ricardo Reis"
     },
     {
-      "indice": 893,
+      "indice": 896,
       "isbn": "9788525415929",
       "titulo": "Poemas de Álvaro de Campos"
     },
     {
-      "indice": 897,
+      "indice": 900,
       "isbn": "9788587781147",
       "titulo": "Aruanda"
     },
     {
-      "indice": 898,
+      "indice": 901,
       "isbn": "9788535913026",
       "titulo": "Do que é Feito o Pesamento"
     },
     {
-      "indice": 901,
+      "indice": 904,
       "isbn": "9788574029115",
       "titulo": "Jornalismo diário: reflexões, recomendações, dicas e exercícios"
     },
     {
-      "indice": 902,
+      "indice": 905,
       "isbn": "9788531407482",
       "titulo": "Mecânica Quântica"
     },
     {
-      "indice": 903,
+      "indice": 906,
       "isbn": "8426428258",
       "titulo": "Poesía Completa"
     },
     {
-      "indice": 904,
+      "indice": 907,
       "isbn": "9788578815332",
       "titulo": "Vegano pelo Mediterrâneo"
     },
     {
-      "indice": 905,
+      "indice": 908,
       "isbn": "9788565042208",
       "titulo": "Apologia de Sócrates & Críton"
     },
     {
-      "indice": 906,
+      "indice": 909,
       "isbn": "9788565042215",
       "titulo": "A Teoria das Idéias (O Sofista/Fédon)"
     },
     {
-      "indice": 907,
+      "indice": 910,
       "isbn": "8476726155",
       "titulo": "La República"
     },
     {
-      "indice": 908,
+      "indice": 911,
       "isbn": "9789876280617",
       "titulo": "Cuentos"
     },
     {
-      "indice": 912,
+      "indice": 915,
       "isbn": "9788535931846",
       "titulo": "Cloro"
     },
     {
-      "indice": 913,
+      "indice": 916,
       "isbn": "8599477188",
       "titulo": "Guia Teorico Practico para o Ensino do Ditado Musical: III & IV Partes"
     },
     {
-      "indice": 914,
+      "indice": 917,
       "isbn": "8599477218",
       "titulo": "Guia Teorico Practico para o Ensino do Ditado Musical: I & II Partes"
     },
     {
-      "indice": 915,
+      "indice": 918,
       "isbn": "9788595710344",
       "titulo": "Putafeminista"
     },
     {
-      "indice": 916,
+      "indice": 919,
       "isbn": "9788635919622",
       "titulo": "Formação do Brasil Contemporâneo"
     },
     {
-      "indice": 917,
+      "indice": 920,
       "isbn": "9788572448321",
       "titulo": "História da América Latina"
     },
     {
-      "indice": 918,
+      "indice": 921,
       "isbn": "9788587394040",
       "titulo": "Estrela vermelha sobre o terceiro mundo"
     },
     {
-      "indice": 919,
+      "indice": 922,
       "isbn": "9788535923513",
       "titulo": "Nu, de botas"
     },
     {
-      "indice": 920,
+      "indice": 923,
       "isbn": "9788528613995",
       "titulo": "Réquiem para Cézanne"
     },
     {
-      "indice": 921,
+      "indice": 924,
       "isbn": "9878498353624",
       "titulo": "Neurociencia"
     },
     {
-      "indice": 922,
+      "indice": 925,
       "isbn": "9788571647992",
       "titulo": "O Arco-Íris da Gravidade"
     },
     {
-      "indice": 923,
+      "indice": 926,
       "isbn": "8575561596",
       "titulo": "O Primo Basilio"
     },
     {
-      "indice": 927,
+      "indice": 930,
       "isbn": "9788525045423",
       "titulo": "80 Anos de Poesia"
     },
     {
-      "indice": 930,
+      "indice": 933,
       "isbn": "9788561260033",
       "titulo": "A geração dos corpos organizados em Maupertuis"
     },
     {
-      "indice": 932,
+      "indice": 935,
       "isbn": "9788561260019",
       "titulo": "Ciência e metafísica na homeopatia de Samuel Hahnemann"
     },
     {
-      "indice": 933,
+      "indice": 936,
       "isbn": "9788535916973",
       "titulo": "Atravessar o Fogo: 310 Letras de Lou Reed"
     },
     {
-      "indice": 935,
+      "indice": 938,
       "isbn": "8598200085",
       "titulo": "O Ano Passado em Lugar Nenhum"
     },
     {
-      "indice": 936,
+      "indice": 939,
       "isbn": "8530802063",
       "titulo": "Albert Einstein/Mileva Maric: Cartas de Amor"
     },
     {
-      "indice": 937,
+      "indice": 940,
       "isbn": "9788535908710",
       "titulo": "O Povo Brasileiro"
     },
     {
-      "indice": 938,
+      "indice": 941,
       "isbn": "9788539000135",
       "titulo": "Sargento Getúlio"
     },
     {
-      "indice": 939,
+      "indice": 942,
       "isbn": "9788599790304",
       "titulo": "A Imprensa entre Antígona e Maquiavel"
     },
     {
-      "indice": 941,
+      "indice": 944,
       "isbn": "8571641862",
       "titulo": "Sir Richard Francis Burton"
     },
     {
-      "indice": 944,
+      "indice": 947,
       "isbn": "9788535911978",
       "titulo": "A Alma Encantadora das Ruas"
     },
     {
-      "indice": 945,
+      "indice": 948,
       "isbn": "9788565530255",
       "titulo": "Proxima Parada: Marte"
     },
     {
-      "indice": 947,
+      "indice": 950,
       "isbn": "9780393080230",
       "titulo": "The Atheist's Guide to Reality: Enjoying Life Without Illusions"
     },
     {
-      "indice": 948,
+      "indice": 951,
       "isbn": "9788515017201",
       "titulo": "Introdução à Filosofia da Ciência"
     },
     {
-      "indice": 951,
+      "indice": 954,
       "isbn": "8572720987",
       "titulo": "Arquivo X: 8. O Raio da Morte"
     },
     {
-      "indice": 952,
+      "indice": 955,
       "isbn": "8586052205",
       "titulo": "Arquivo X: A Morte Vem do Espaço"
     },
     {
-      "indice": 954,
+      "indice": 957,
       "isbn": "9788577991167",
       "titulo": "Pedro Páramo"
     },
     {
-      "indice": 957,
+      "indice": 960,
       "isbn": "9788535917567",
       "titulo": "Vergonha"
     },
     {
-      "indice": 960,
+      "indice": 963,
       "isbn": "9788535211771",
       "titulo": "Inteligencia Artificial"
     },
     {
-      "indice": 963,
+      "indice": 966,
       "isbn": "9788467497304",
       "titulo": "El Túnel"
     },
     {
-      "indice": 965,
+      "indice": 968,
       "isbn": "9786557852323",
       "titulo": "Repúblicas do Novo Mundo: O Experimento Político Latino-americano do Século XIX"
     },
     {
-      "indice": 975,
+      "indice": 978,
       "isbn": "9788576164715",
       "titulo": "Palestina"
     },
     {
-      "indice": 977,
+      "indice": 980,
       "isbn": "9788571646287",
       "titulo": "Tempo de Despertar"
     },
     {
-      "indice": 979,
+      "indice": 982,
       "isbn": "9788535902709",
       "titulo": "Tio Tungstênio"
     },
     {
-      "indice": 980,
+      "indice": 983,
       "isbn": "9788535920178",
       "titulo": "Diário de Oaxaca"
     },
     {
-      "indice": 989,
+      "indice": 992,
       "isbn": "848403142X",
       "titulo": "Cuentos, Historietas y Fabulas"
     },
     {
-      "indice": 991,
+      "indice": 994,
       "isbn": "9871187629",
       "titulo": "La Filosofia en el Tocador"
     },
     {
-      "indice": 992,
+      "indice": 995,
       "isbn": "8525410047",
       "titulo": "Os Crimes do Amor"
     },
     {
-      "indice": 993,
+      "indice": 996,
       "isbn": "8521902654",
       "titulo": "Cartas a Che Guevara: O mundo trinta anos depois"
     },
     {
-      "indice": 994,
+      "indice": 997,
       "isbn": "9788575595503",
       "titulo": "Nós que amávamos tanto O capital: Leituras de Marx no Brasil"
     },
     {
-      "indice": 995,
+      "indice": 998,
       "isbn": "9788571262508",
       "titulo": "A ameaça interna: psicanálise dos novos fascismos globais"
     },
     {
-      "indice": 996,
+      "indice": 999,
       "isbn": "394502949",
       "titulo": "Cosmos"
     },
     {
-      "indice": 1000,
+      "indice": 1003,
       "isbn": "9788573266245",
       "titulo": "O cara mais esperto do Facebook"
     },
     {
-      "indice": 1002,
+      "indice": 1005,
       "isbn": "9788544104200",
       "titulo": "O Que Eu Aprendi Sendo Xingado na Internet"
     },
     {
-      "indice": 1004,
+      "indice": 1007,
       "isbn": "553149660",
       "titulo": "The Catcher in the Rye"
     },
     {
-      "indice": 1008,
+      "indice": 1011,
       "isbn": "9788501058782",
       "titulo": "Por Uma Outra Globalização"
     },
     {
-      "indice": 1009,
+      "indice": 1012,
       "isbn": "9786559210824",
       "titulo": "Comporte-se: A biologia humana em nosso melhor e pior"
     },
     {
-      "indice": 1010,
+      "indice": 1013,
       "isbn": "9788535940084",
       "titulo": "Determinados: A ciência da vida sem livre-arbítrio"
     },
     {
-      "indice": 1011,
+      "indice": 1014,
       "isbn": "9788594930965",
       "titulo": "Violão Canção"
     },
     {
-      "indice": 1017,
+      "indice": 1020,
       "isbn": "9788599296257",
       "titulo": "1001 Filmes Para Ver Antes de Morrer"
     },
     {
-      "indice": 1018,
+      "indice": 1021,
       "isbn": "8571393621",
       "titulo": "Harmonia"
     },
     {
-      "indice": 1020,
+      "indice": 1023,
       "isbn": "9788535930948",
       "titulo": "Dicionário da Escravidão e Liberdade"
     },
     {
-      "indice": 1025,
+      "indice": 1028,
       "isbn": "9788535928679",
       "titulo": "Borges Babilônico: Uma Enciclopédia"
     },
     {
-      "indice": 1027,
+      "indice": 1030,
       "isbn": "9788574784694",
       "titulo": "Negros em Buenos Aires"
     },
     {
-      "indice": 1029,
+      "indice": 1032,
       "isbn": "9788532645128",
       "titulo": "Tratado Sobre a Clemencia"
     },
     {
-      "indice": 1032,
+      "indice": 1035,
       "isbn": "9788575038680",
       "titulo": "A Revolta da Vacina"
     },
     {
-      "indice": 1034,
+      "indice": 1037,
       "isbn": "192834878",
       "titulo": "Frankenstein"
     },
     {
-      "indice": 1035,
+      "indice": 1038,
       "isbn": "9788573265156",
       "titulo": "O Livro do Travesseiro"
     },
     {
-      "indice": 1037,
+      "indice": 1040,
       "isbn": "9788584441594",
       "titulo": "Cérebro Adolescente: O grande potencial, a coragem e a criatividade da mente dos 12 aos 24 anos"
     },
     {
-      "indice": 1038,
+      "indice": 1041,
       "isbn": "9786073151528",
       "titulo": "La Vida Secreta de la Mente"
     },
     {
-      "indice": 1040,
+      "indice": 1043,
       "isbn": "9788501088109",
       "titulo": "Se Eu Fechar os Olhos agora"
     },
     {
-      "indice": 1041,
+      "indice": 1044,
       "isbn": "9788580573893",
       "titulo": "Vidas Provisórias"
     },
     {
-      "indice": 1043,
+      "indice": 1046,
       "isbn": "9788535921588",
       "titulo": "Os Sentidos do Lulismo: Reforma Gradual e Pacto Conservador"
     },
     {
-      "indice": 1044,
+      "indice": 1047,
       "isbn": "9788578273125",
       "titulo": "Libertação Animal"
     },
     {
-      "indice": 1045,
+      "indice": 1048,
       "isbn": "380713330",
       "titulo": "Animal Liberation"
     },
     {
-      "indice": 1047,
+      "indice": 1050,
       "isbn": "879759666",
       "titulo": "How Are We to Live?"
     },
     {
-      "indice": 1050,
+      "indice": 1053,
       "isbn": "9788535917703",
       "titulo": "Brasil: de Getúlio a Castello"
     },
     {
-      "indice": 1053,
+      "indice": 1056,
       "isbn": "9788578812890",
       "titulo": "Alimentação sem carne"
     },
     {
-      "indice": 1054,
+      "indice": 1057,
       "isbn": "9788520939079",
       "titulo": "A Riqueza das Nações"
     },
     {
-      "indice": 1056,
+      "indice": 1059,
       "isbn": "9788535926934",
       "titulo": "Linha M"
     },
     {
-      "indice": 1057,
+      "indice": 1060,
       "isbn": "9788535921083",
       "titulo": "O Xangô de Baker Street"
     },
     {
-      "indice": 1058,
+      "indice": 1061,
       "isbn": "9788535921083",
       "titulo": "O Homem Que Matou Getúlio Vargas"
     },
     {
-      "indice": 1059,
+      "indice": 1062,
       "isbn": "9788535921083",
       "titulo": "Assassinato na Academia Brasileira de Letras"
     },
     {
-      "indice": 1060,
+      "indice": 1063,
       "isbn": "9788535921083",
       "titulo": "As Enganadas"
     },
     {
-      "indice": 1061,
+      "indice": 1064,
       "isbn": "8587122150",
       "titulo": "Para Entender o Brasil"
     },
     {
-      "indice": 1067,
+      "indice": 1070,
       "isbn": "3829013450",
       "titulo": "La Cocina Vegetariana"
     },
     {
-      "indice": 1071,
+      "indice": 1074,
       "isbn": "8586052035",
       "titulo": "Arquivo X: 4. Assassino Mortal"
     },
     {
-      "indice": 1072,
+      "indice": 1075,
       "isbn": "8572720944",
       "titulo": "Arquivo X: 6. A Besta Humana"
     },
     {
-      "indice": 1073,
+      "indice": 1076,
       "isbn": "8586052159",
       "titulo": "Arquivo X: Projeto Litchfield (EVA)"
     },
     {
-      "indice": 1076,
+      "indice": 1079,
       "isbn": "844871556X",
       "titulo": "Rojo y Negro"
     },
     {
-      "indice": 1077,
+      "indice": 1080,
       "isbn": "8573022930",
       "titulo": "À Espera de Um Milagre"
     },
     {
-      "indice": 1079,
+      "indice": 1082,
       "isbn": "84376012207",
       "titulo": "Siete Teorias de la Naturaleza Humana"
     },
     {
-      "indice": 1080,
+      "indice": 1083,
       "isbn": "8476726724",
       "titulo": "La Isla del Tesoro"
     },
     {
-      "indice": 1082,
+      "indice": 1085,
       "isbn": "8513011290",
       "titulo": "Drácula"
     },
     {
-      "indice": 1084,
+      "indice": 1087,
       "isbn": "978531415272",
       "titulo": "Cego é Aquele Que Só Vê a Bola: O Futebol Paulistano e a Formação de Corinthians, Palmeiras e São Paulo"
     },
     {
-      "indice": 1089,
+      "indice": 1092,
       "isbn": "9788535914139",
       "titulo": "Sua Resposta Vale um Bilhão"
     },
     {
-      "indice": 1094,
+      "indice": 1097,
       "isbn": "978141034591",
       "titulo": "The Black Swan: The Impact of the Highly Improbable"
     },
     {
-      "indice": 1099,
+      "indice": 1102,
       "isbn": "8572322728",
       "titulo": "Inocência"
     },
     {
-      "indice": 1100,
+      "indice": 1103,
       "isbn": "9788579490637",
       "titulo": "No teu deserto"
     },
     {
-      "indice": 1101,
+      "indice": 1104,
       "isbn": "9788501096685",
       "titulo": "Nada"
     },
     {
-      "indice": 1102,
+      "indice": 1105,
       "isbn": "8586303313",
       "titulo": "Cérebros e Computadores: A Complementaridade Analógico-Digital na Informática e na Educação"
     },
     {
-      "indice": 1104,
+      "indice": 1107,
       "isbn": "9788521614623",
       "titulo": "Fisica para Cientistas e Engenheiros Vol. 1: Mecanica, Oscilaçoes e Ondas, Termodinamica"
     },
     {
-      "indice": 1105,
+      "indice": 1108,
       "isbn": "9788521614623",
       "titulo": "Fisica para Cientistas e Engenheiros Vol. 2: Eletricidade e Magnetismo, Ótica"
     },
     {
-      "indice": 1106,
+      "indice": 1109,
       "isbn": "9788521614623",
       "titulo": "Fisica para Cientistas e Engenheiros Vol. 3: Fisica Moderna: Mecanica Quantica, Relatividade e a Estrutura da Matéria"
     },
     {
-      "indice": 1113,
+      "indice": 1116,
       "isbn": "9788578271121",
       "titulo": "O Hobbit"
     },
     {
-      "indice": 1114,
+      "indice": 1117,
       "isbn": "9788578271268",
       "titulo": "O Silmarillion"
     },
     {
-      "indice": 1115,
+      "indice": 1118,
       "isbn": "9780140449174",
       "titulo": "Anna Karenina"
     },
     {
-      "indice": 1118,
+      "indice": 1121,
       "isbn": "9871187475",
       "titulo": "La Muerte de Iván Iich / No Puedo Callarme"
     },
     {
-      "indice": 1121,
+      "indice": 1124,
       "isbn": "9788531414800",
       "titulo": "Dinâmica Estocástica e Irreversibilidade"
     },
     {
-      "indice": 1122,
+      "indice": 1125,
       "isbn": "9786560001770",
       "titulo": "Os Imortais"
     },
     {
-      "indice": 1123,
+      "indice": 1126,
       "isbn": "9879525647",
       "titulo": "Historia de la revolución Rusa Tomo I"
     },
     {
-      "indice": 1124,
+      "indice": 1127,
       "isbn": "9879525647",
       "titulo": "Historia de la revolución Rusa Tomo II"
     },
     {
-      "indice": 1125,
+      "indice": 1128,
       "isbn": "9879525647",
       "titulo": "Historia de la revolución Rusa Tomo III"
     },
     {
-      "indice": 1126,
+      "indice": 1129,
       "isbn": "9788569536338",
       "titulo": "Como esmagar o fascismo"
     },
     {
-      "indice": 1130,
+      "indice": 1133,
       "isbn": "9788537001943",
       "titulo": "A Arte da Guerra"
     },
     {
-      "indice": 1131,
+      "indice": 1134,
       "isbn": "9788535916836",
       "titulo": "As Bruxas de Eastwick"
     },
     {
-      "indice": 1133,
+      "indice": 1136,
       "isbn": "9788584257386",
       "titulo": "O Direito Penal da Guerra às Drogas"
     },
     {
-      "indice": 1134,
+      "indice": 1137,
       "isbn": "9508070226",
       "titulo": "Las raices y los Frutos"
     },
     {
-      "indice": 1135,
+      "indice": 1138,
       "isbn": "9682802407",
       "titulo": "El Libro de Oro de la Sabiduria"
     },
     {
-      "indice": 1136,
+      "indice": 1139,
       "isbn": "8508001231",
       "titulo": "Para Gostar de Ler:  Vol 5-Crônicas"
     },
     {
-      "indice": 1138,
+      "indice": 1141,
       "isbn": "8508026889",
       "titulo": "Para Gostar de Ler:  Vol 9-Contos"
     },
     {
-      "indice": 1139,
+      "indice": 1142,
       "isbn": "8573512598",
       "titulo": "Batman Begins"
     },
     {
-      "indice": 1140,
+      "indice": 1143,
       "isbn": "9788576430841",
       "titulo": "Diversidade Sexual e Homofobia no Brasil"
     },
     {
-      "indice": 1141,
+      "indice": 1144,
       "isbn": "9786560081024",
       "titulo": "Marx a contrapelo:\ncontribuições para uma releitura da crítica da economia política"
     },
     {
-      "indice": 1142,
+      "indice": 1145,
       "isbn": "8506042062",
       "titulo": "Meu Pe de Laranja Lima"
     },
     {
-      "indice": 1146,
+      "indice": 1149,
       "isbn": "8525404373",
       "titulo": "Comedias da Vida Privada"
     },
     {
-      "indice": 1147,
+      "indice": 1150,
       "isbn": "9788525406248",
       "titulo": "Todas as histórias do analista de Bagé"
     },
     {
-      "indice": 1149,
+      "indice": 1152,
       "isbn": "9786587036298",
       "titulo": "Um Drama no Ar/Mestre Zacharius"
     },
     {
-      "indice": 1150,
+      "indice": 1153,
       "isbn": "9788508067976",
       "titulo": "Auto da Barca do Inferno/Farsa de Inês Pereira/auto da Índia"
     },
     {
-      "indice": 1151,
+      "indice": 1154,
       "isbn": "9788574787480",
       "titulo": "As Relações Étnico-Raciais e o Futebol do Rio de Janeiro: Mitos, Discriminação e Mobilidade Social"
     },
     {
-      "indice": 1152,
+      "indice": 1155,
       "isbn": "9788575035269",
       "titulo": "Lampião e Lancelot"
     },
     {
-      "indice": 1154,
+      "indice": 1157,
       "isbn": "9788578812515",
       "titulo": "Veggie burgers para todo mundo"
     },
     {
-      "indice": 1156,
+      "indice": 1159,
       "isbn": "9780724413518",
       "titulo": "A Revolução Francesa: 1789-1799"
     },
     {
-      "indice": 1161,
+      "indice": 1164,
       "isbn": "9788588325159",
       "titulo": "Mecânica Clássica - Volume 2"
     },
     {
-      "indice": 1168,
+      "indice": 1171,
       "isbn": "9788595082649",
       "titulo": "A Intuicionista"
     },
     {
-      "indice": 1169,
+      "indice": 1172,
       "isbn": "9788595080294",
       "titulo": "Os Caminhos para a Liberdade"
     },
     {
-      "indice": 1170,
+      "indice": 1173,
       "isbn": "9788595085497",
       "titulo": "Reformatório Nickel"
     },
     {
-      "indice": 1171,
+      "indice": 1174,
       "isbn": "9788580577440",
       "titulo": "Navegue a Lágrima"
     },
     {
-      "indice": 1173,
+      "indice": 1176,
       "isbn": "9788563223173",
       "titulo": "Lobisomem sem Barba"
     },
     {
-      "indice": 1174,
+      "indice": 1177,
       "isbn": "9788535921991",
       "titulo": "Diversidade da Vida"
     },
     {
-      "indice": 1175,
+      "indice": 1178,
       "isbn": "74504789",
       "titulo": "Economia"
     },
     {
-      "indice": 1176,
+      "indice": 1179,
       "isbn": "9788563560841",
       "titulo": "Orlando"
     },
     {
-      "indice": 1178,
+      "indice": 1181,
       "isbn": "9788565530644",
       "titulo": "Tempo Bom, Tempo Ruim"
     },
     {
-      "indice": 1180,
+      "indice": 1183,
       "isbn": "9789875802797",
       "titulo": "Un Año con Schopenhauer"
     },
     {
-      "indice": 1182,
+      "indice": 1185,
       "isbn": "9788539300525",
       "titulo": "A Revolução Argelina"
     },
     {
-      "indice": 1183,
+      "indice": 1186,
       "isbn": "857449007X",
       "titulo": "Musashi Volume 1"
     },
     {
-      "indice": 1184,
+      "indice": 1187,
       "isbn": "9788574480145",
       "titulo": "Musashi Volume 2"
     },
     {
-      "indice": 1186,
+      "indice": 1189,
       "isbn": "9788574846642",
       "titulo": "A Quimica Entre Nos"
     },
     {
-      "indice": 1189,
+      "indice": 1192,
       "isbn": "9786587233826",
       "titulo": "No Gramado em que a Luta o Aguarda: Antifacismo e a Disputa pela Democracia no Palmeiras"
     },
     {
-      "indice": 1192,
+      "indice": 1195,
       "isbn": "9788506043325",
       "titulo": "Os meninos morenos"
     },
     {
-      "indice": 1193,
+      "indice": 1196,
       "isbn": "9788598078373",
       "titulo": "A Menina Que Roubava Livros"
     },
     {
-      "indice": 1194,
+      "indice": 1197,
       "isbn": "9786556128650",
       "titulo": "Corpo, Tesão & Capital"
     },
     {
-      "indice": 1197,
+      "indice": 1200,
       "isbn": "9788539300426",
       "titulo": "A Revolução Mexicana"
     },
     {
-      "indice": 1198,
+      "indice": 1201,
       "isbn": "9788520459416",
       "titulo": "Fisiologia geral integrativa: Volume 2 - Transporte"
     },
     {
-      "indice": 1199,
+      "indice": 1202,
       "isbn": "9788520459430",
       "titulo": "Fisiologia geral integrativa: Volume 3 - O meio interno"
     },
     {
-      "indice": 1200,
+      "indice": 1203,
       "isbn": "9788520459331",
       "titulo": "Fisiologia geral integrativa: Volume 4 - processamento e movimento"
     },
     {
-      "indice": 1201,
+      "indice": 1204,
       "isbn": "9786560081321",
       "titulo": "Saudades do que nunca fomos: brasileiros e o futebol"
     },
     {
-      "indice": 1204,
+      "indice": 1207,
       "isbn": "9788524404559",
       "titulo": "Probabilidade: um curso em nível intermediário"
     },
     {
-      "indice": 1206,
+      "indice": 1209,
       "isbn": "9788524404269",
       "titulo": "Introdução aos sistemas dinâmicos"
     },
     {
-      "indice": 1208,
+      "indice": 1211,
       "isbn": "9788527716765",
       "titulo": "Física Radiológica"
     },
     {
-      "indice": 1209,
+      "indice": 1212,
       "isbn": "9788585373917",
       "titulo": "Vargas & Perón- Aproximações e Perspectivas"
     },
     {
-      "indice": 1210,
+      "indice": 1213,
       "isbn": "9788542242737",
       "titulo": "Guerra perfeita"
     }

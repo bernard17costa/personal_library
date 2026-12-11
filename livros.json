@@ -39,7 +39,7 @@
         "edicao": "1",
         "lingua": "English",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/140585-M.jpg"
     },
     {
         "isbn": "9781403901071",
@@ -69,7 +69,6 @@
         "emprestado": "",
         "capa": ""
     },
-    
     {
         "isbn": "9780471794318",
         "titulo": "Common errors in statistics (and how to avoid them)",
@@ -124,7 +123,7 @@
         "edicao": "2",
         "lingua": "Português",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/4919411-M.jpg"
     },
     {
         "isbn": "9780812018691",
@@ -239,7 +238,7 @@
         "capa": "https://covers.openlibrary.org/b/id/1135578-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Methods of Statistical Analysis",
         "titulo original": "Methods of Statistical Analysis",
         "autor": "Goulden, Cyril H.",
@@ -252,7 +251,6 @@
         "emprestado": "",
         "capa": ""
     },
-    
     {
         "isbn": "9780470141151",
         "titulo": "Introduction to Bayesian statistics",
@@ -310,7 +308,7 @@
         "capa": "https://covers.openlibrary.org/b/id/314942-M.jpg"
     },
     {
-        "isbn": "--",
+        "isbn": "",
         "titulo": "Noções de Estatística",
         "titulo original": "Noções de Estatística",
         "autor": "Botter, Denise Aparecida; Paula, Gilberto Alvarenga; Leite, José GAlvão; COrdani, Lisbeth Kaiserlian",
@@ -323,7 +321,6 @@
         "emprestado": "",
         "capa": ""
     },
-    
     {
         "isbn": "9780198568322",
         "titulo": "Data Analysis",
