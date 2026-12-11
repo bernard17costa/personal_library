@@ -3,7 +3,7 @@
   "reparos_sintaxe": [],
   "campos_realinhados": [],
   "titulos_originais_preenchidos": 0,
-  "generos_preenchidos": 467,
+  "generos_preenchidos": 0,
   "isbns_invalidos": [
     {
       "indice": 4,
@@ -5246,11 +5246,6 @@
       "indice": 164,
       "isbn": "9788585934439",
       "titulo": "Os sentidos do trabalho: ensaio sobre a afirmação e a negação do trabalho"
-    },
-    {
-      "indice": 168,
-      "isbn": "9788429150155",
-      "titulo": "Calculo II"
     },
     {
       "indice": 169,
