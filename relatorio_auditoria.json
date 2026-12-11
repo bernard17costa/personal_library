@@ -1554,7 +1554,7 @@
       },
       {
         "indice": 158,
-        "titulo": "Poesias Completas : Volume 1",
+        "titulo": "Literaturas Completas : Volume 1",
         "autor": "Andrade, Mário de"
       }
     ],
@@ -1595,7 +1595,7 @@
       },
       {
         "indice": 672,
-        "titulo": "Toda Poesia",
+        "titulo": "Toda Literatura",
         "autor": "Leminski, Paulo"
       },
       {
@@ -2058,12 +2058,12 @@
     {
       "indice": 158,
       "isbn": "9788520934234",
-      "titulo": "Poesias Completas : Volume 1"
+      "titulo": "Literaturas Completas : Volume 1"
     },
     {
       "indice": 159,
       "isbn": "9788520934241",
-      "titulo": "Poesias Completas : Volume 2"
+      "titulo": "Literaturas Completas : Volume 2"
     },
     {
       "indice": 162,
@@ -2433,12 +2433,12 @@
     {
       "indice": 283,
       "isbn": "8533615000",
-      "titulo": "História Universal da Música: Volume 1"
+      "titulo": "História Universal da Literatura: Volume 1"
     },
     {
       "indice": 284,
       "isbn": "8533615019",
-      "titulo": "História Universal da Música: Volume 2"
+      "titulo": "História Universal da Literatura: Volume 2"
     },
     {
       "indice": 285,
@@ -3093,7 +3093,7 @@
     {
       "indice": 514,
       "isbn": "9788576570493",
-      "titulo": "Neuromancer"
+      "titulo": "NeuLiteraturar"
     },
     {
       "indice": 518,
@@ -3448,7 +3448,7 @@
     {
       "indice": 672,
       "isbn": "9788535924626",
-      "titulo": "Toda Poesia"
+      "titulo": "Toda Literatura"
     },
     {
       "indice": 673,
@@ -3473,7 +3473,7 @@
     {
       "indice": 680,
       "isbn": "9788535927955",
-      "titulo": "Música do Universo, A: Ondas Gravitacionais e a Maior Descoberta Científica dos Últimos Cem Anos"
+      "titulo": "Literatura do Universo, A: Ondas Gravitacionais e a Maior Descoberta Científica dos Últimos Cem Anos"
     },
     {
       "indice": 682,
@@ -4173,7 +4173,7 @@
     {
       "indice": 930,
       "isbn": "9788525045423",
-      "titulo": "80 Anos de Poesia"
+      "titulo": "80 Anos de Literatura"
     },
     {
       "indice": 933,
@@ -5660,12 +5660,12 @@
     {
       "indice": 283,
       "isbn": "8533615000",
-      "titulo": "História Universal da Música: Volume 1"
+      "titulo": "História Universal da Literatura: Volume 1"
     },
     {
       "indice": 284,
       "isbn": "8533615019",
-      "titulo": "História Universal da Música: Volume 2"
+      "titulo": "História Universal da Literatura: Volume 2"
     },
     {
       "indice": 285,
@@ -6420,7 +6420,7 @@
     {
       "indice": 514,
       "isbn": "9788576570493",
-      "titulo": "Neuromancer"
+      "titulo": "NeuLiteraturar"
     },
     {
       "indice": 518,
@@ -6920,7 +6920,7 @@
     {
       "indice": 680,
       "isbn": "9788535927955",
-      "titulo": "Música do Universo, A: Ondas Gravitacionais e a Maior Descoberta Científica dos Últimos Cem Anos"
+      "titulo": "Literatura do Universo, A: Ondas Gravitacionais e a Maior Descoberta Científica dos Últimos Cem Anos"
     },
     {
       "indice": 682,
@@ -7770,7 +7770,7 @@
     {
       "indice": 930,
       "isbn": "9788525045423",
-      "titulo": "80 Anos de Poesia"
+      "titulo": "80 Anos de Literatura"
     },
     {
       "indice": 933,
