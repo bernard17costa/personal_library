@@ -2,15 +2,8 @@
   "total_registros": 1190,
   "reparos_sintaxe": [],
   "campos_realinhados": [],
-  "titulos_originais_preenchidos": 6,
+  "titulos_originais_preenchidos": 0,
   "isbns_invalidos": [
-    {
-      "indice": 1,
-      "isbn_original": "97801950387",
-      "isbn_limpo": "97801950387",
-      "titulo": "",
-      "motivo": "tamanho_invalido (11 dígitos)"
-    },
     {
       "indice": 23,
       "isbn_original": "",
@@ -1719,22 +1712,12 @@
       }
     ]
   },
-  "registros_vazios": [
-    {
-      "indice": 1,
-      "isbn": "97801950387"
-    }
-  ],
+  "registros_vazios": [],
   "sem_capa_apos_busca": [
-    {
-      "indice": 1,
-      "isbn": "97801950387",
-      "titulo": ""
-    },
     {
       "indice": 3,
       "isbn": "9788536300528",
-      "titulo": "Memória"
+      "titulo": "Memória: Da Mente As Moléculas"
     },
     {
       "indice": 14,
