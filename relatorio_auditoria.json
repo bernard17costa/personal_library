@@ -1444,7 +1444,7 @@
       "indice": 1179,
       "isbn_original": "",
       "isbn_limpo": "",
-      "titulo": "O Príncipio do FIm",
+      "titulo": "O Príncipio do Fim",
       "motivo": "isbn_vazio"
     },
     {
@@ -1506,7 +1506,7 @@
       },
       {
         "indice": 1169,
-        "titulo": "Probabilidade e Estatística",
+        "titulo": "Estatística O que é, para que serve, como funciona",
         "autor": "Wheelan, Charles"
       }
     ],
@@ -5808,11 +5808,6 @@
       "titulo": "Pequena Abelha"
     },
     {
-      "indice": 331,
-      "isbn": "",
-      "titulo": "A Revolução Iraniana"
-    },
-    {
       "indice": 333,
       "isbn": "9788569536048",
       "titulo": "Dichavando o poder: drogas e autonomia"
@@ -7078,11 +7073,6 @@
       "titulo": "Assim Começa o Mal"
     },
     {
-      "indice": 729,
-      "isbn": "",
-      "titulo": "A Revolução Venezuelana"
-    },
-    {
       "indice": 730,
       "isbn": "9788577433728",
       "titulo": "Reformismo e a contrarrevolução, O – estudos sobre o Chile"
@@ -7553,11 +7543,6 @@
       "titulo": "Carta No Coturno: A Volta Do Partido Fardado No Brasil"
     },
     {
-      "indice": 871,
-      "isbn": "8525005037",
-      "titulo": "A Revolução dos Bichos"
-    },
-    {
       "indice": 874,
       "isbn": "9871093748",
       "titulo": "El Arte de Amar"
@@ -7761,11 +7746,6 @@
       "indice": 935,
       "isbn": "9788535916973",
       "titulo": "Atravessar o Fogo: 310 Letras de Lou Reed"
-    },
-    {
-      "indice": 936,
-      "isbn": "9788535929805",
-      "titulo": "A Revolução Que Mudou o Mundo: Rússia, 1917"
     },
     {
       "indice": 937,
@@ -8358,11 +8338,6 @@
       "titulo": "Auto da Barca do Inferno/Farsa de Inês Pereira/auto da Índia"
     },
     {
-      "indice": 1155,
-      "isbn": "",
-      "titulo": "A Revolução Coreana"
-    },
-    {
       "indice": 1156,
       "isbn": "9788578812515",
       "titulo": "Veggie burgers para todo mundo"
@@ -8373,64 +8348,9 @@
       "titulo": "Cartas Inglesas / Tratado de Metafísica / Dicionário Filosófico / O Filósofo Ignorante"
     },
     {
-      "indice": 1158,
-      "isbn": "9780724413518",
-      "titulo": "A Revolução Francesa: 1789-1799"
-    },
-    {
-      "indice": 1160,
-      "isbn": "9788535925043",
-      "titulo": "Graça Infinita"
-    },
-    {
-      "indice": 1162,
-      "isbn": "9788588325029",
-      "titulo": "Mecânica Clássica - Volume 1"
-    },
-    {
-      "indice": 1163,
-      "isbn": "9788588325159",
-      "titulo": "Mecânica Clássica - Volume 2"
-    },
-    {
       "indice": 1165,
       "isbn": "9788535926255",
       "titulo": "Para Explicar o Mundo: A Descoberta da Ciência Moderna"
-    },
-    {
-      "indice": 1168,
-      "isbn": "",
-      "titulo": "Terra Nua"
-    },
-    {
-      "indice": 1169,
-      "isbn": "9788537815120",
-      "titulo": "Probabilidade e Estatística"
-    },
-    {
-      "indice": 1170,
-      "isbn": "9788595082649",
-      "titulo": "A Intuicionista"
-    },
-    {
-      "indice": 1171,
-      "isbn": "9788595080294",
-      "titulo": "Os Caminhos para a Liberdade"
-    },
-    {
-      "indice": 1172,
-      "isbn": "9788595085497",
-      "titulo": "Reformatório Nickel"
-    },
-    {
-      "indice": 1174,
-      "isbn": "",
-      "titulo": "Um Marido Idela / Salomé"
-    },
-    {
-      "indice": 1175,
-      "isbn": "9788563223173",
-      "titulo": "Lobisomem sem Barba"
     },
     {
       "indice": 1176,
@@ -8438,134 +8358,9 @@
       "titulo": "Diversidade da Vida"
     },
     {
-      "indice": 1177,
-      "isbn": "74504789",
-      "titulo": "Economia"
-    },
-    {
-      "indice": 1178,
-      "isbn": "9788563560841",
-      "titulo": "Orlando"
-    },
-    {
       "indice": 1179,
       "isbn": "",
-      "titulo": "O Príncipio do FIm"
-    },
-    {
-      "indice": 1182,
-      "isbn": "9789875802797",
-      "titulo": "Un Año con Schopenhauer"
-    },
-    {
-      "indice": 1184,
-      "isbn": "9788539300525",
-      "titulo": "A Revolução Argelina"
-    },
-    {
-      "indice": 1185,
-      "isbn": "857449007X",
-      "titulo": "Musashi Volume 1"
-    },
-    {
-      "indice": 1186,
-      "isbn": "9788574480145",
-      "titulo": "Musashi Volume 2"
-    },
-    {
-      "indice": 1188,
-      "isbn": "9788574846642",
-      "titulo": "A Quimica Entre Nos"
-    },
-    {
-      "indice": 1191,
-      "isbn": "9786587233826",
-      "titulo": "No Gramado em que a Luta o Aguarda: Antifacismo e a Disputa pela Democracia no Palmeiras"
-    },
-    {
-      "indice": 1192,
-      "isbn": "9788569536468",
-      "titulo": "Como nasce e morre o fascismo"
-    },
-    {
-      "indice": 1193,
-      "isbn": "",
-      "titulo": "Vito Grandam"
-    },
-    {
-      "indice": 1195,
-      "isbn": "9788598078373",
-      "titulo": "A Menina Que Roubava Livros"
-    },
-    {
-      "indice": 1196,
-      "isbn": "9786556128650",
-      "titulo": "Corpo, Tesão & Capital"
-    },
-    {
-      "indice": 1198,
-      "isbn": "9788520006115",
-      "titulo": "Problemas de gênero: Feminismo e subversão da identidade"
-    },
-    {
-      "indice": 1199,
-      "isbn": "9788539300426",
-      "titulo": "A Revolução Mexicana"
-    },
-    {
-      "indice": 1200,
-      "isbn": "9788520459416",
-      "titulo": "Fisiologia geral integrativa: Volume 2 - Transporte"
-    },
-    {
-      "indice": 1201,
-      "isbn": "9788520459430",
-      "titulo": "Fisiologia geral integrativa: Volume 3 - O meio interno"
-    },
-    {
-      "indice": 1202,
-      "isbn": "9788520459331",
-      "titulo": "Fisiologia geral integrativa: Volume 4 - processamento e movimento"
-    },
-    {
-      "indice": 1203,
-      "isbn": "9786560081321",
-      "titulo": "Saudades do que nunca fomos: brasileiros e o futebol"
-    },
-    {
-      "indice": 1205,
-      "isbn": "9788524404283",
-      "titulo": "Análise de fourier e equações diferenciais parciais"
-    },
-    {
-      "indice": 1206,
-      "isbn": "9788524404559",
-      "titulo": "Probabilidade: um curso em nível intermediário"
-    },
-    {
-      "indice": 1208,
-      "isbn": "9788524404269",
-      "titulo": "Introdução aos sistemas dinâmicos"
-    },
-    {
-      "indice": 1210,
-      "isbn": "9788527716765",
-      "titulo": "Física Radiológica"
-    },
-    {
-      "indice": 1212,
-      "isbn": "9788542242737",
-      "titulo": "Guerra perfeita"
-    },
-    {
-      "indice": 1213,
-      "isbn": "",
-      "titulo": "Ensaios"
-    },
-    {
-      "indice": 1214,
-      "isbn": "",
-      "titulo": "Textos selecionados"
+      "titulo": "O Príncipio do Fim"
     }
   ]
 }
