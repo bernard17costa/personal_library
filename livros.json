@@ -8,6 +8,7 @@
         "editora": "",
         "publicacao": "",
         "impressao": "",
+        "genero": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
@@ -15,13 +16,14 @@
     },
     {
         "isbn": "9788531403279",
-        "titulo": "",
-        "titulo original": "",
+        "titulo": "Princípios de Eletrodinâmica Clássica",
+        "titulo original": "Princípios de Eletrodinâmica Clássica",
         "autor": "",
         "tradutor": "",
-        "editora": "",
-        "publicacao": "",
+        "editora": "EDUSP",
+        "publicacao": "1996",
         "impressao": "",
+        "genero": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
@@ -36,6 +38,7 @@
         "editora": "",
         "publicacao": "",
         "impressao": "",
+        "genero": "",
         "edicao": "",
         "lingua": "",
         "emprestado": "",
@@ -7989,7 +7992,7 @@
         "edicao": "1",
         "lingua": "Português",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/15777548-M.jpg"
     },
     {
         "isbn": "9788576653202",
@@ -9369,7 +9372,7 @@
         "edicao": "1",
         "lingua": "English",
         "emprestado": "",
-        "capa": ""
+        "capa": "https://covers.openlibrary.org/b/id/15773053-M.jpg"
     },
     {
         "isbn": "9788522009770",
